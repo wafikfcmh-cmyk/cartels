@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="theme-color" content="#f0f4f8" />
+  <title>Cartel interactif — Musée de la Mer, Al Hoceima</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/icon.svg" />
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-sea-bed"></div>
+    <div class="ambient-gradient"></div>
+    <div class="ambient-god-rays"></div>
+    <div class="ambient-caustics"></div>
+    <div class="ambient-grid"></div>
+    <div class="ambient-ripple ripple-a"></div>
+    <div class="ambient-ripple ripple-b"></div>
+    <div class="ambient-ripple ripple-c"></div>
+    <div class="ambient-orb orb-a"></div>
+    <div class="ambient-orb orb-b"></div>
+    <div class="ambient-fish fish-a"></div>
+    <div class="ambient-fish fish-b"></div>
+    <div class="ambient-fish fish-c"></div>
+    <div class="ambient-bubbles" id="ambientBubbles"></div>
+  </div>
+
+  <div class="shell shell--pro">
+    <header class="masthead masthead--pro">
+      <div class="brand-lockup">
+        <div class="brand-mark brand-mark--animated" aria-hidden="true">
+          <svg class="brand-mark-svg" viewBox="0 0 64 64" width="44" height="44">
+            <defs>
+              <linearGradient id="brandSea" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#7ee8e0"></stop>
+                <stop offset="0.5" stop-color="#3eb8d8"></stop>
+                <stop offset="1" stop-color="#1a6fa0"></stop>
+              </linearGradient>
+              <linearGradient id="brandWave" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0" stop-color="rgba(126,232,224,0.35)"></stop>
+                <stop offset="1" stop-color="rgba(62,184,216,0.08)"></stop>
+              </linearGradient>
+            </defs>
+            <circle cx="32" cy="32" r="29" fill="url(#brandSea)" opacity="0.22"></circle>
+            <path class="brand-wave brand-wave--1" d="M4 42c8-4 16-4 24 0s16 4 24 0" fill="none" stroke="url(#brandWave)" stroke-width="2.2" stroke-linecap="round"></path>
+            <path class="brand-wave brand-wave--2" d="M4 48c8-4 16-4 24 0s16 4 24 0" fill="none" stroke="url(#brandWave)" stroke-width="1.6" stroke-linecap="round" opacity="0.7"></path>
+            <path d="M10 30c9-11 20-15 31-10 5 3 10 5 13 4l-5 4 5 4c-3-1-8 1-13 4-11 5-22 1-31-10Z" fill="url(#brandSea)"></path>
+            <circle cx="40.5" cy="29" r="1.5" fill="#f0fffe"></circle>
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <p class="eyebrow" data-i18n-museum>Musée de la Pêche Maritime</p>
+          <h1 class="brand-title" data-i18n-borne>Borne 1 — Espèces emblématiques documentées</h1>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="lang-switch" role="group" aria-label="Langue">
+          <button class="lang-btn" data-lang="fr" aria-label="Français">
+            <span class="flag-badge flag-fr" aria-hidden="true"></span>
+            <span class="lang-text">FR</span>
+          </button>
+          <button class="lang-btn" data-lang="ar" aria-label="العربية">
+            <span class="flag-badge flag-ma" aria-hidden="true"></span>
+            <span class="lang-text">AR</span>
+          </button>
+          <button class="lang-btn" data-lang="en" aria-label="English">
+            <span class="flag-badge flag-us" aria-hidden="true"></span>
+            <span class="lang-text">EN</span>
+          </button>
+        </div>
+        <div class="version-chip" id="versionTag">v2.0.0</div>
+      </div>
+    </header>
+
+    <div class="update-banner" id="updateToast" role="status" aria-live="polite">
+      <span class="update-dot"></span>
+      <span data-i18n-newcontent>Nouveau contenu publié</span>
+    </div>
+
+    <main class="app-shell app-shell--pro" id="app">
+      <section class="screen active" data-screen="home">
+        <div class="hero-panel hero-panel--pro">
+          <div class="hero-copy">
+            <p class="hero-kicker" data-i18n-select>Choisir une espèce</p>
+            <h2 class="hero-title" data-i18n-borne>Borne 1 — Espèces emblématiques documentées</h2>
+            <p class="hero-intro" data-i18n-intro></p>
+          </div>
+          <div class="hero-stats" id="heroStats"></div>
+        </div>
+
+        <div class="section-head section-head--pro">
+          <div class="section-head-accent" aria-hidden="true"></div>
+          <div class="section-head-copy">
+            <p class="section-kicker" data-i18n-factscollection>Repères documentaires</p>
+            <h3 class="section-title" data-i18n-select>Choisir une espèce</h3>
+          </div>
+        </div>
+
+        <div class="species-grid" id="speciesGrid"></div>
+      </section>
+
+      <section class="screen" data-screen="species">
+        <div class="detail-hero detail-hero--pro" id="detailHero">
+          <div class="detail-image-frame">
+            <img id="speciesHeroImg" alt="" class="detail-image" />
+          </div>
+          <div class="detail-copy">
+            <p class="detail-kicker" data-i18n-overview>Vue d'ensemble</p>
+            <h2 class="detail-name" id="speciesName"></h2>
+            <p class="detail-scientific" id="speciesScientific"></p>
+            <p class="detail-overview" id="speciesOverview"></p>
+            <div class="detail-metrics">
+              <div class="metric-card">
+                <span class="metric-label" data-i18n-localnames>Noms locaux</span>
+                <span class="metric-value" id="speciesLocalNames"></span>
+              </div>
+              <div class="metric-card">
+                <span class="metric-label" data-i18n-size>Taille</span>
+                <span class="metric-value" id="speciesSize"></span>
+              </div>
+              <div class="metric-card">
+                <span class="metric-label" data-i18n-particularity>Particularité</span>
+                <span class="metric-value" id="speciesParticularity"></span>
+              </div>
+            </div>
+            <div class="info-widget" id="otherInfoWidget" hidden>
+              <button class="info-widget-trigger" id="otherInfoToggle" type="button" aria-expanded="false">
+                <span class="info-widget-icon" aria-hidden="true">
+                  <svg class="info-widget-icon-svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 16v-4M12 8h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </span>
+                <span data-i18n-otherinfo>Autres informations</span>
+              </button>
+              <div class="info-widget-panel" id="otherInfoPanel"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-sections" id="detailSections"></div>
+      </section>
+
+      <section class="screen" data-screen="facts">
+        <div class="panel-header panel-header--pro">
+          <p class="section-kicker" data-i18n-factscollection>Repères documentaires</p>
+          <h2 class="panel-title" id="factsTitle"></h2>
+          <p class="panel-subtitle" id="factsSubtitle"></p>
+        </div>
+        <ul class="facts-list" id="factsList"></ul>
+      </section>
+
+      <section class="screen" data-screen="quiz">
+        <div class="panel-header panel-header--pro">
+          <p class="section-kicker" data-i18n-quiz>Quiz</p>
+          <h2 class="panel-title" id="quizTitle"></h2>
+          <p class="panel-subtitle" data-i18n-quizprompt>Testez vos connaissances sur cette sélection.</p>
+        </div>
+        <div class="quiz-shell quiz-shell--pro">
+          <div class="quiz-progress" id="quizStep">1 / 1</div>
+          <h3 class="quiz-question" id="quizQuestion"></h3>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-feedback" id="quizFeedback"></div>
+          <div class="quiz-result" id="quizResult" hidden>
+            <div class="quiz-score-ring">
+              <span class="score-value" id="scoreNum">0</span>
+              <span class="score-total" id="scoreTotal">/ 0</span>
+            </div>
+            <p class="score-label" data-i18n-score>Score obtenu</p>
+            <button class="primary-btn" id="btnRestart" data-i18n-restart>Rejouer</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="dock-nav dock-nav--pro">
+      <button class="dock-btn" data-go="back" aria-label="Retour">
+        <span class="dock-icon dock-icon--svg" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+            <path class="dock-stroke-anim" d="M20 8L12 16l8 8M12 16h12" />
+          </svg>
+        </span>
+        <span class="dock-label" data-i18n-back>Retour</span>
+      </button>
+      <button class="dock-btn" data-go="home" aria-label="Accueil">
+        <span class="dock-icon dock-icon--svg" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path class="dock-float-anim" d="M6 14L16 6l10 8v14a2 2 0 01-2 2H8a2 2 0 01-2-2V14z" />
+            <path d="M12 28V18h8v10" />
+          </svg>
+        </span>
+        <span class="dock-label" data-i18n-home>Accueil</span>
+      </button>
+      <button class="dock-btn dock-btn-accent" data-go="facts">
+        <span class="dock-icon dock-icon--svg" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path class="dock-sparkle-anim" d="M16 4v4M16 24v4M4 16h4M24 16h4" />
+            <path d="M16 11c-2.5 0-4.5 2-4.5 4.5S13.5 20 16 20s4.5-2 4.5-4.5S18.5 11 16 11z" />
+            <path d="M11 22c1.5 2 3.5 3 5 3s3.5-1 5-3" />
+          </svg>
+        </span>
+        <span class="dock-label" data-i18n-dyk>Le saviez-vous ?</span>
+      </button>
+      <button class="dock-btn dock-btn-accent" data-go="quiz">
+        <span class="dock-icon dock-icon--svg" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <circle class="dock-ring-anim" cx="16" cy="15" r="10" />
+            <path class="dock-bob-anim" d="M16 21v.01M13.8 13a2.2 2.2 0 114.4 0c0 1.5-1.1 2-2.2 3" />
+          </svg>
+        </span>
+        <span class="dock-label" data-i18n-quiz>Quiz</span>
+      </button>
+    </nav>
+  </div>
+
+  <div class="screensaver" id="screensaver" aria-hidden="true">
+    <div class="screensaver-card screensaver-card--pro">
+      <p class="screensaver-kicker" data-i18n-museum>Musée de la Pêche Maritime</p>
+      <h2 class="screensaver-title" data-i18n-borne>Borne 1 — Espèces emblématiques documentées</h2>
+      <p class="screensaver-copy" data-i18n-tap>Touchez l'écran pour commencer</p>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("sw.js").catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

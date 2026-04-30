@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="dauBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a4d5e"/>
+      <stop offset="0.25" stop-color="#7a93a8"/>
+      <stop offset="0.55" stop-color="#d6dee5"/>
+      <stop offset="0.8" stop-color="#f0e9c5"/>
+      <stop offset="1" stop-color="#c4a96a"/>
+    </linearGradient>
+    <linearGradient id="dauGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4a857"/>
+      <stop offset="0.5" stop-color="#f3d28b"/>
+      <stop offset="1" stop-color="#d4a857"/>
+    </linearGradient>
+    <radialGradient id="dauEye" cx="0.4" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.35" stop-color="#c0a868"/>
+      <stop offset="1" stop-color="#0d1a2a"/>
+    </radialGradient>
+    <filter id="dauShadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+    <pattern id="dauScales" x="0" y="0" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 7 Q7 0 14 7 Q7 14 0 7 Z" fill="none" stroke="#9caab8" stroke-width="0.5" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <g filter="url(#dauShadow)">
+    <!-- BODY (oval, deep) -->
+    <path d="M70 110 Q80 30 250 40 Q400 50 460 70 L500 50 L478 105 L510 110 L478 115 L500 170 L460 150 Q400 170 250 180 Q80 190 70 110 Z"
+          fill="url(#dauBody)" stroke="#1c2a3d" stroke-width="1.4"/>
+    <!-- scales pattern -->
+    <path d="M80 110 Q90 45 245 55 Q395 65 455 75 Q480 100 478 115 Q480 130 455 145 Q395 155 245 165 Q90 175 80 110 Z"
+          fill="url(#dauScales)" opacity="0.5"/>
+
+    <!-- Golden band between eyes (signature of Sparus aurata) -->
+    <path d="M100 95 Q115 78 138 90" stroke="url(#dauGold)" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <!-- Dark gill spot -->
+    <circle cx="130" cy="92" r="6" fill="#5a3a1a" opacity="0.7"/>
+
+    <!-- lateral line -->
+    <path d="M120 105 Q280 100 440 110" stroke="#1c2a3d" stroke-width="1" fill="none" opacity="0.5"/>
+
+    <!-- Long dorsal fin spine -->
+    <path d="M180 60 L250 25 L350 32 L420 60 Q410 70 350 65 L250 60 L180 65 Z"
+          fill="#3a4d5e" stroke="#1c2a3d" stroke-width="0.8" opacity="0.95"/>
+    <g stroke="#1c2a3d" stroke-width="0.6" opacity="0.8">
+      <line x1="195" y1="60" x2="195" y2="40"/>
+      <line x1="220" y1="55" x2="220" y2="32"/>
+      <line x1="250" y1="50" x2="250" y2="28"/>
+      <line x1="285" y1="48" x2="285" y2="30"/>
+      <line x1="320" y1="48" x2="320" y2="30"/>
+      <line x1="355" y1="50" x2="355" y2="33"/>
+      <line x1="390" y1="55" x2="390" y2="40"/>
+    </g>
+
+    <!-- Pectoral fin -->
+    <path d="M170 130 Q205 175 240 152 Q210 140 170 130 Z" fill="#7a93a8" stroke="#1c2a3d" stroke-width="0.6" opacity="0.9"/>
+    <!-- Pelvic fin -->
+    <path d="M205 155 L225 180 L245 158 Z" fill="#7a93a8" stroke="#1c2a3d" stroke-width="0.6"/>
+    <!-- Anal fin -->
+    <path d="M310 165 L355 195 L390 168 Z" fill="#3a4d5e" stroke="#1c2a3d" stroke-width="0.8"/>
+
+    <!-- Mouth -->
+    <path d="M88 110 Q70 117 60 105" stroke="#1c2a3d" stroke-width="1.6" fill="none"/>
+    <!-- Lips -->
+    <path d="M70 115 Q80 116 88 113" stroke="#5a3a1a" stroke-width="1" fill="none" opacity="0.6"/>
+
+    <!-- Eye -->
+    <circle cx="118" cy="98" r="11" fill="url(#dauEye)" stroke="#1c2a3d" stroke-width="0.8"/>
+    <circle cx="115" cy="95" r="3" fill="#fff"/>
+  </g>
+</svg>

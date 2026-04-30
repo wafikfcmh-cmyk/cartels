@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#103961"/>
+      <stop offset="1" stop-color="#051428"/>
+    </linearGradient>
+    <linearGradient id="fish" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7fd3ff"/>
+      <stop offset="1" stop-color="#0a86c9"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3d28b"/>
+      <stop offset="1" stop-color="#d4a857"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="36" fill="url(#bg)"/>
+  <circle cx="96" cy="96" r="78" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.6"/>
+  <circle cx="96" cy="96" r="68" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.35"/>
+  <path d="M40 96 Q70 70 110 88 L140 70 L132 90 L150 92 L132 100 L140 122 L110 104 Q70 122 40 96 Z"
+        fill="url(#fish)"/>
+  <circle cx="118" cy="92" r="3" fill="#fff"/>
+  <text x="96" y="170" font-family="Georgia, serif" font-size="14" font-weight="700"
+        text-anchor="middle" fill="url(#gold)" letter-spacing="2">CARTEL</text>
+</svg>

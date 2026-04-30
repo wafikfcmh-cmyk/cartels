@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 220" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="espBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a2438"/>
+      <stop offset="0.3" stop-color="#3d5a7a"/>
+      <stop offset="0.55" stop-color="#7a8fa6"/>
+      <stop offset="0.8" stop-color="#c9d2dc"/>
+      <stop offset="1" stop-color="#9aa6b3"/>
+    </linearGradient>
+    <linearGradient id="espShine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="espEye" cx="0.4" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.35" stop-color="#3a5070"/>
+      <stop offset="1" stop-color="#0d1a2a"/>
+    </radialGradient>
+    <filter id="espShadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#espShadow)">
+    <!-- Long sword bill (rostrum) -->
+    <path d="M30 110 L150 100 L150 120 L30 110 Z"
+          fill="url(#espBody)" stroke="#0a1426" stroke-width="1"/>
+
+    <!-- Streamlined body -->
+    <path d="M150 85 Q220 60 400 72 Q500 80 580 75 L630 50 L600 110 L640 115 L600 120 L630 175 L580 150 Q500 145 400 152 Q220 165 150 140 Z"
+          fill="url(#espBody)" stroke="#0a1426" stroke-width="1.2"/>
+
+    <!-- Lateral line -->
+    <path d="M170 113 Q350 105 590 115" stroke="#0a1426" stroke-width="0.8" fill="none" opacity="0.4"/>
+
+    <!-- Silver belly shine -->
+    <path d="M170 130 Q350 145 590 130 Q400 152 170 130 Z" fill="url(#espShine)"/>
+
+    <!-- HUGE first dorsal fin (sail-like) -->
+    <path d="M210 75 Q235 5 270 12 Q300 8 330 25 L335 78 Q280 70 210 75 Z"
+          fill="#1a2438" stroke="#0a1426" stroke-width="1"/>
+    <g stroke="#0a1426" stroke-width="0.6" opacity="0.7">
+      <line x1="225" y1="73" x2="232" y2="20"/>
+      <line x1="250" y1="68" x2="258" y2="10"/>
+      <line x1="280" y1="65" x2="287" y2="9"/>
+      <line x1="310" y1="68" x2="318" y2="20"/>
+    </g>
+
+    <!-- Second dorsal -->
+    <path d="M450 75 L475 55 L495 78 Z" fill="#1a2438" stroke="#0a1426" stroke-width="0.8"/>
+
+    <!-- Anal fins -->
+    <path d="M280 150 L305 175 L335 148 Z" fill="#1a2438" stroke="#0a1426" stroke-width="0.8"/>
+    <path d="M460 145 L485 168 L505 145 Z" fill="#1a2438" stroke="#0a1426" stroke-width="0.8"/>
+
+    <!-- Pectoral fin (long, sickle-shaped) -->
+    <path d="M195 125 Q250 195 320 165 Q260 145 195 125 Z"
+          fill="#3d5a7a" stroke="#0a1426" stroke-width="0.8" opacity="0.92"/>
+
+    <!-- Caudal fin (lunate, powerful) -->
+    <path d="M580 75 L645 30 L630 75 L640 110 L630 145 L645 195 L580 150 L595 110 L580 75 Z"
+          fill="#1a2438" stroke="#0a1426" stroke-width="1"/>
+
+    <!-- Eye -->
+    <circle cx="172" cy="100" r="9" fill="url(#espEye)" stroke="#0a1426" stroke-width="0.8"/>
+    <circle cx="169" cy="97" r="2.5" fill="#fff"/>
+  </g>
+</svg>

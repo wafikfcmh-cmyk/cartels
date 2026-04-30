@@ -1,0 +1,27 @@
+{
+  "name": "Cartel interactif — Musée de la Mer, Al Hoceima",
+  "short_name": "Mer Al Hoceima",
+  "description": "Borne tactile pour les visiteurs du Musée de la mer d'Al Hoceima : espèces, faits marquants et quiz.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#eef2f7",
+  "theme_color": "#f0f4f8",
+  "lang": "fr",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

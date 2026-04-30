@@ -1,0 +1,782 @@
+{
+  "version": "1.1.0",
+  "publishedAt": "2026-04-26T21:30:00Z",
+  "museum": {
+    "fr": "Musée de la Pêche Maritime",
+    "ar": "متحف الصيد البحري",
+    "en": "Maritime Fishing Museum"
+  },
+  "borneTitle": {
+    "fr": "Borne 1 — Les principales espèces pêchées au Maroc",
+    "ar": "الكشك 1 — أهم الأنواع المصطادة في المغرب",
+    "en": "Kiosk 1 — Main species fished in Morocco"
+  },
+  "intro": {
+    "fr": "Les eaux marocaines abritent une biodiversité marine riche en raison de la position géographique exceptionnelle du Maroc. Elles couvrent 500 km de côte méditerranéenne et 3 000 km de côte atlantique dans le Grand Écosystème Marin du Courant des Canaries, caractérisé par un upwelling très actif et productif. La faune marine des côtes marocaines compte près de 7 136 espèces identifiées à ce jour, dont plus de 250 espèces sont débarquées annuellement.",
+    "ar": "تزخر المياه المغربية بتنوع بيولوجي بحري غني بفضل الموقع الجغرافي الاستثنائي للمغرب. تمتد على 500 كلم من الساحل المتوسطي و3000 كلم من الساحل الأطلسي ضمن النظام البيئي البحري الكبير لتيار الكناري. تضم الحيوانات البحرية للسواحل المغربية ما يقارب 7136 نوعاً، يتم تفريغ أكثر من 250 نوعاً سنوياً.",
+    "en": "Moroccan waters host a rich marine biodiversity thanks to Morocco's exceptional geographic position. They cover 500 km of Mediterranean coast and 3,000 km of Atlantic coast in the Canary Current Large Marine Ecosystem, characterized by a very active and productive upwelling. Marine fauna counts nearly 7,136 species, with more than 250 landed annually."
+  },
+  "ui": {
+    "selectSpecies": { "fr": "Choisissez une espèce", "ar": "اختر نوعاً", "en": "Choose a species" },
+    "habitat": { "fr": "Habitat", "ar": "الموطن", "en": "Habitat" },
+    "diet": { "fr": "Alimentation", "ar": "التغذية", "en": "Diet" },
+    "distribution": { "fr": "Répartition géographique", "ar": "التوزيع الجغرافي", "en": "Geographic distribution" },
+    "reproduction": { "fr": "Reproduction", "ar": "التكاثر", "en": "Reproduction" },
+    "fisheries": { "fr": "Pêche au Maroc", "ar": "الصيد في المغرب", "en": "Fishing in Morocco" },
+    "didYouKnow": { "fr": "Le saviez-vous ?", "ar": "هل تعلم؟", "en": "Did you know?" },
+    "quiz": { "fr": "Quiz", "ar": "اختبار", "en": "Quiz" },
+    "back": { "fr": "Retour", "ar": "رجوع", "en": "Back" },
+    "home": { "fr": "Accueil", "ar": "الرئيسية", "en": "Home" },
+    "next": { "fr": "Suivant", "ar": "التالي", "en": "Next" },
+    "previous": { "fr": "Précédent", "ar": "السابق", "en": "Previous" },
+    "correct": { "fr": "Bonne réponse !", "ar": "إجابة صحيحة!", "en": "Correct!" },
+    "wrong": { "fr": "Mauvaise réponse", "ar": "إجابة خاطئة", "en": "Wrong answer" },
+    "quizScore": { "fr": "Votre score", "ar": "نتيجتك", "en": "Your score" },
+    "restart": { "fr": "Rejouer", "ar": "إعادة", "en": "Restart" },
+    "production": { "fr": "Production 2023", "ar": "الإنتاج 2023", "en": "2023 Production" },
+    "tons": { "fr": "tonnes", "ar": "طن", "en": "tons" },
+    "tapToStart": { "fr": "Touchez l'écran pour commencer", "ar": "المس الشاشة للبدء", "en": "Touch the screen to start" },
+    "newContent": { "fr": "Nouveau contenu disponible", "ar": "محتوى جديد متاح", "en": "New content available" },
+    "updating": { "fr": "Mise à jour…", "ar": "جاري التحديث…", "en": "Updating…" },
+    "version": { "fr": "Version", "ar": "الإصدار", "en": "Version" }
+  },
+  "species": [
+    {
+      "id": "poulpe",
+      "image": "assets/species/poulpe.png",
+      "color": "#c4561e",
+      "name": { "fr": "Poulpe commun", "ar": "الأخطبوط الشائع", "en": "Common Octopus" },
+      "scientific": "Octopus vulgaris (Cuvier, 1788)",
+      "production2023": 43240,
+      "tagline": {
+        "fr": "Curiosité évolutive surnommée « extraterrestre » pour son intelligence remarquable.",
+        "ar": "كائن غريب يلقب بـ«الفضائي» لذكائه اللافت.",
+        "en": "Evolutionary curiosity nicknamed 'alien' for its remarkable intelligence."
+      },
+      "description": {
+        "fr": "Doté d'un système nerveux complexe, le poulpe possède huit tentacules avec jusqu'à 200 ventouses chacun. Au Maroc, l'espèce dominante est le poulpe commun (Octopus vulgaris).",
+        "ar": "يمتلك الأخطبوط جهازاً عصبياً معقداً، وله ثمانية مجسات تحتوي كل منها على ما يصل إلى 200 محجم. في المغرب، النوع الأكثر هيمنة هو الأخطبوط الشائع.",
+        "en": "Equipped with a complex nervous system, the octopus has eight tentacles each with up to 200 suckers. In Morocco, the dominant species is Octopus vulgaris."
+      },
+      "habitat": {
+        "fr": "Vit près du fond marin, entre la côte et environ 200 m de profondeur dans les eaux marocaines.",
+        "ar": "يعيش بالقرب من قاع البحر، بين الساحل وحوالي 200 م في المياه المغربية.",
+        "en": "Lives near the sea floor, between the coast and about 200 m deep in Moroccan waters."
+      },
+      "diet": {
+        "fr": "Espèce carnivore : crustacés, mollusques et poissons.",
+        "ar": "نوع لاحم: قشريات ورخويات وأسماك.",
+        "en": "Carnivorous: crustaceans, molluscs and fish."
+      },
+      "distribution": {
+        "fr": "Au Maroc, abondant dans l'Atlantique Sud (Tarfaya–Cap Blanc) et en Méditerranée (Al Hoceima–Cap Trois Fourches).",
+        "ar": "في المغرب، يكثر في الأطلسي الجنوبي (طرفاية-الرأس الأبيض) والمتوسط (الحسيمة-رأس ثلاثة فروع).",
+        "en": "In Morocco, abundant in the South Atlantic (Tarfaya–Cape Blanc) and Mediterranean (Al Hoceima–Cape Three Forks)."
+      },
+      "reproduction": {
+        "fr": "Reproduction sexuée à fécondation interne. La femelle pond 130 000 à 250 000 œufs et les protège jusqu'à éclosion. Ponte au printemps et automne.",
+        "ar": "تكاثر جنسي بإخصاب داخلي. تضع الأنثى 130,000 إلى 250,000 بيضة وتحميها حتى الفقس. الإباضة في الربيع والخريف.",
+        "en": "Sexual reproduction with internal fertilization. Female lays 130,000 to 250,000 eggs and protects them. Spawning in spring and autumn."
+      },
+      "fisheries": {
+        "fr": "Pêché par chalutiers hauturiers congélateurs, chalutiers côtiers et barques artisanales (pots). Stock en équilibre fragile : limitation des captures, zoning, taille minimale, repos biologique.",
+        "ar": "يصطاد بسفن أعالي البحار، سفن ساحلية وقوارب تقليدية (الجرة). المخزون في توازن هش: تحديد الكميات، التقسيم، الحجم الأدنى، الراحة البيولوجية.",
+        "en": "Fished by offshore freezer trawlers, coastal trawlers and artisanal boats (pots). Stock in fragile balance: catch limits, zoning, minimum size, biological rest."
+      },
+      "didYouKnow": {
+        "fr": [
+          "Grâce à des cellules pigmentées, le poulpe change de couleur pour se camoufler.",
+          "En cas de danger, il expulse un jet d'encre noir pour fuir.",
+          "Ses yeux et son système nerveux sont exceptionnellement développés.",
+          "Il est solitaire, sédentaire et territorial.",
+          "Après l'éclosion, la femelle meurt — elle ne se reproduit qu'une fois."
+        ],
+        "ar": [
+          "بفضل خلايا صبغية، يغير الأخطبوط لونه للتمويه.",
+          "عند الخطر، يطلق نفاثة حبر سوداء للهرب.",
+          "عيناه وجهازه العصبي متطوران بشكل استثنائي.",
+          "كائن منعزل، مستقر، ومدافع عن منطقته.",
+          "بعد الفقس، تموت الأنثى — تتكاثر مرة واحدة في حياتها."
+        ],
+        "en": [
+          "Thanks to pigmented cells, the octopus changes colour to camouflage.",
+          "In danger, it expels black ink to flee.",
+          "Its eyes and nervous system are exceptionally developed.",
+          "Solitary, sedentary and highly territorial.",
+          "After hatching, the female dies — she reproduces only once."
+        ]
+      },
+      "quiz": [
+        { "question": { "fr": "Combien de tentacules le poulpe possède-t-il ?", "ar": "كم عدد مجسات الأخطبوط؟", "en": "How many tentacles does an octopus have?" }, "options": [{ "fr": "4 tentacules", "ar": "4 مجسات", "en": "4 tentacles" }, { "fr": "8 tentacules", "ar": "8 مجسات", "en": "8 tentacles" }], "answer": 1 },
+        { "question": { "fr": "Pourquoi le poulpe expulse-t-il un jet d'encre ?", "ar": "لماذا يطلق الأخطبوط نفاثة حبر؟", "en": "Why does the octopus expel ink?" }, "options": [{ "fr": "Pour fuir son prédateur", "ar": "للهرب من المفترس", "en": "To flee its predator" }, { "fr": "Pour se reproduire", "ar": "للتكاثر", "en": "To reproduce" }], "answer": 0 },
+        { "question": { "fr": "Où vit le poulpe ?", "ar": "أين يعيش الأخطبوط؟", "en": "Where does the octopus live?" }, "options": [{ "fr": "Dans la colonne d'eau", "ar": "في عمود الماء", "en": "In the water column" }, { "fr": "Près du fond", "ar": "قرب القاع", "en": "Near the bottom" }], "answer": 1 },
+        { "question": { "fr": "De quelle couleur est le poulpe ?", "ar": "ما لون الأخطبوط؟", "en": "What colour is the octopus?" }, "options": [{ "fr": "Brune", "ar": "بني", "en": "Brown" }, { "fr": "Variable", "ar": "متغير", "en": "Variable" }], "answer": 1 },
+        { "question": { "fr": "Le poulpe est aveugle.", "ar": "الأخطبوط أعمى.", "en": "The octopus is blind." }, "options": [{ "fr": "Vrai", "ar": "صحيح", "en": "True" }, { "fr": "Faux", "ar": "خطأ", "en": "False" }], "answer": 1 },
+        { "question": { "fr": "Le poulpe est une espèce abondante au Maroc.", "ar": "الأخطبوط نوع وفير في المغرب.", "en": "The octopus is abundant in Morocco." }, "options": [{ "fr": "Faux", "ar": "خطأ", "en": "False" }, { "fr": "Vrai", "ar": "صحيح", "en": "True" }], "answer": 1 }
+      ]
+    },
+    {
+      "id": "sardine",
+      "image": "assets/species/sardine.png",
+      "color": "#5b8db5",
+      "name": { "fr": "Sardine commune", "ar": "السردين الشائع", "en": "European Pilchard" },
+      "scientific": "Sardina pilchardus (Walbaum, 1792)",
+      "production2023": 720044,
+      "tagline": {
+        "fr": "Reine des débarquements marocains : 50 à 60 % de la pêche nationale.",
+        "ar": "ملكة التفريغات المغربية: 50 إلى 60% من الصيد الوطني.",
+        "en": "Queen of Moroccan landings: 50 to 60% of national catches."
+      },
+      "description": {
+        "fr": "Petit poisson pélagique grégaire qui se déplace en bancs serrés. Effectue des migrations journalières en remontant la nuit pour se nourrir. Espèce la plus pêchée du Maroc.",
+        "ar": "سمكة سطحية صغيرة تعيش في أسراب كثيفة. تقوم بهجرات يومية صاعدة ليلاً للتغذي. النوع الأكثر اصطياداً في المغرب.",
+        "en": "Small gregarious pelagic fish moving in tight schools. Performs daily migrations rising at night to feed. Morocco's most fished species."
+      },
+      "habitat": {
+        "fr": "Espèce pélagique entre 15 et 200 m. Migrations nycthémérales : remonte à la surface la nuit.",
+        "ar": "نوع سطحي بين 15 و200 م. هجرات ليلية نهارية: تصعد إلى السطح ليلاً.",
+        "en": "Pelagic species between 15 and 200 m. Diel migrations: rises to the surface at night."
+      },
+      "diet": {
+        "fr": "Juvéniles : phytoplancton. Adultes : zooplancton.",
+        "ar": "الصغار: عوالق نباتية. البالغون: عوالق حيوانية.",
+        "en": "Juveniles: phytoplankton. Adults: zooplankton."
+      },
+      "distribution": {
+        "fr": "Au Maroc : Méditerranée (Nador–Mdiq), Atlantique (Larache–Rabat, El Jadida–Essaouira, Laâyoune–Boujdour, Dakhla).",
+        "ar": "في المغرب: المتوسط (الناظور-المضيق)، الأطلسي (العرائش-الرباط، الجديدة-الصويرة، العيون-بوجدور، الداخلة).",
+        "en": "In Morocco: Mediterranean (Nador–Mdiq), Atlantic (Larache–Rabat, El Jadida–Essaouira, Laâyoune–Boujdour, Dakhla)."
+      },
+      "reproduction": {
+        "fr": "Reproduction sexuée à fécondation externe. Ponte toute l'année avec pics : janvier–mars (Méditerranée et Atlantique Nord), janvier–mars et novembre–décembre (Atlantique Centre/Sud).",
+        "ar": "تكاثر جنسي بإخصاب خارجي. الإباضة طوال السنة مع ذروات: يناير-مارس (المتوسط والأطلسي الشمالي)، يناير-مارس ونونبر-دجنبر (الأطلسي الوسط/الجنوب).",
+        "en": "Sexual reproduction with external fertilization. Spawning year-round with peaks: January–March (Mediterranean and North Atlantic), January–March and November–December (Centre/South Atlantic)."
+      },
+      "fisheries": {
+        "fr": "4 flottilles : senneurs côtiers, chalutiers RSW, chalutiers étrangers, barques artisanales (swilka). Stocks variables : Méditerranée surexploité, Atlantique Nord pleinement exploité, Centre/Sud non pleinement à pleinement exploité.",
+        "ar": "أربعة أساطيل: سفن السنار الساحلية، سفن RSW المبردة، سفن أجنبية، قوارب تقليدية (سويلكا). مخزونات متغيرة: المتوسط مفرط الاستغلال، الأطلسي الشمالي مستغل بالكامل.",
+        "en": "4 fleets: coastal seiners, RSW trawlers, foreign trawlers, artisanal boats (swilka). Variable stocks: Mediterranean overexploited, North Atlantic fully exploited, Centre/South partially to fully exploited."
+      },
+      "didYouKnow": {
+        "fr": [
+          "La migration jour-nuit s'appelle « migration nycthémérale ».",
+          "Une femelle peut pondre jusqu'à 60 000 œufs.",
+          "Œufs et larves sont planctoniques (ichtyoplancton).",
+          "La température conditionne son abondance.",
+          "50 à 60 % des débarquements marocains sont composés de sardine.",
+          "Pour préserver l'espèce : ne pas dépasser 45 sardines/kg en Méditerranée."
+        ],
+        "ar": [
+          "هجرة الليل والنهار تسمى «الهجرة الليلية النهارية».",
+          "يمكن للأنثى وضع حتى 60,000 بيضة.",
+          "البيض واليرقات عوالق سمكية.",
+          "درجة الحرارة تحدد وفرته.",
+          "50 إلى 60% من التفريغات المغربية سردين.",
+          "للحفاظ على النوع: لا تتجاوز 45 سردينة/كلغ في المتوسط."
+        ],
+        "en": [
+          "The day-night migration is called diel vertical migration.",
+          "A female can lay up to 60,000 eggs.",
+          "Eggs and larvae are planktonic (ichthyoplankton).",
+          "Water temperature drives its abundance.",
+          "50 to 60% of Moroccan landings are sardine.",
+          "To preserve: max 45 sardines/kg in Mediterranean."
+        ]
+      },
+      "quiz": [
+        { "question": { "fr": "La sardine se nourrit :", "ar": "السردين يتغذى:", "en": "The sardine feeds:" }, "options": [{ "fr": "Le jour", "ar": "نهاراً", "en": "By day" }, { "fr": "La nuit", "ar": "ليلاً", "en": "By night" }], "answer": 1 },
+        { "question": { "fr": "Où vit la sardine ?", "ar": "أين يعيش السردين؟", "en": "Where does the sardine live?" }, "options": [{ "fr": "Dans la colonne d'eau", "ar": "في عمود الماء", "en": "In the water column" }, { "fr": "Près du fond", "ar": "قرب القاع", "en": "Near the bottom" }], "answer": 0 },
+        { "question": { "fr": "La fécondation des œufs de sardine est :", "ar": "إخصاب بيض السردين:", "en": "Sardine egg fertilization is:" }, "options": [{ "fr": "Interne", "ar": "داخلي", "en": "Internal" }, { "fr": "Externe", "ar": "خارجي", "en": "External" }], "answer": 1 },
+        { "question": { "fr": "Les paramètres environnementaux conditionnent l'abondance.", "ar": "العوامل البيئية تحدد وفرة السردين.", "en": "Environmental parameters drive sardine abundance." }, "options": [{ "fr": "Vrai", "ar": "صحيح", "en": "True" }, { "fr": "Faux", "ar": "خطأ", "en": "False" }], "answer": 0 },
+        { "question": { "fr": "Par combien de flottilles la sardine est-elle exploitée ?", "ar": "بكم أسطول يستغل السردين؟", "en": "How many fleets exploit sardines?" }, "options": [{ "fr": "6 flottilles", "ar": "6 أساطيل", "en": "6 fleets" }, { "fr": "4 flottilles", "ar": "4 أساطيل", "en": "4 fleets" }], "answer": 1 },
+        { "question": { "fr": "La sardine est l'espèce la plus abondante au Maroc.", "ar": "السردين هو النوع الأكثر وفرة في المغرب.", "en": "Sardine is the most abundant species in Morocco." }, "options": [{ "fr": "Faux", "ar": "خطأ", "en": "False" }, { "fr": "Vrai", "ar": "صحيح", "en": "True" }], "answer": 1 }
+      ]
+    },
+    {
+      "id": "merlu",
+      "image": "assets/species/merlu.png",
+      "color": "#7a8896",
+      "name": { "fr": "Merlu européen", "ar": "النازلي الأوروبي", "en": "European Hake" },
+      "scientific": "Merluccius merluccius (Linnaeus, 1758)",
+      "production2023": 7463,
+      "tagline": {
+        "fr": "Poisson démersal grégaire au stock surexploité — un trésor à protéger.",
+        "ar": "سمك قاعي اجتماعي مخزونه مفرط الاستغلال — كنز يستحق الحماية.",
+        "en": "Gregarious demersal fish — overexploited stock, a treasure to protect."
+      },
+      "description": {
+        "fr": "Poisson démersal qui vit en groupe sur les fonds sableux et vaseux. Au Maroc, deux merlus noirs (M. senegalensis, M. polli) habitent l'Atlantique sud.",
+        "ar": "سمك قاعي يعيش في جماعات على القيعان الرملية والطينية. في المغرب نوعان من النازلي الأسود في الأطلسي الجنوبي.",
+        "en": "Demersal fish living in groups on sandy and muddy bottoms. Morocco hosts two black hakes (M. senegalensis, M. polli) in the South Atlantic."
+      },
+      "habitat": {
+        "fr": "Démersale entre 30 et 400 m, jusqu'à 1000 m. Migrations nycthémérales : remonte la nuit.",
+        "ar": "قاعي بين 30 و400 م، حتى 1000 م. هجرات ليلية: يصعد ليلاً.",
+        "en": "Demersal between 30 and 400 m, up to 1000 m. Diel migrations: rises at night."
+      },
+      "diet": {
+        "fr": "Juvéniles : zooplancton. Adultes : poissons (sardine, anchois…).",
+        "ar": "الصغار: عوالق حيوانية. البالغون: أسماك (سردين، أنشوجة…).",
+        "en": "Juveniles: zooplankton. Adults: fish (sardine, anchovy…)."
+      },
+      "distribution": {
+        "fr": "Atlantique Nord-Est et Méditerranée. Au Maroc : abondant entre Moulay Bousselham et Casablanca, et Agadir.",
+        "ar": "شمال شرق الأطلسي والمتوسط. في المغرب: يكثر بين مولاي بوسلهام والدار البيضاء وأكادير.",
+        "en": "Northeast Atlantic and Mediterranean. In Morocco: abundant between Moulay Bousselham and Casablanca, and Agadir."
+      },
+      "reproduction": {
+        "fr": "Sexuée. Toute l'année en Méditerranée marocaine ; principalement en hiver (déc.–fév.) en Atlantique. Fécondation externe.",
+        "ar": "جنسي. طوال السنة في المتوسط المغربي؛ في الشتاء (دجنبر-فبراير) بالأطلسي. إخصاب خارجي.",
+        "en": "Sexual. Year-round in Moroccan Mediterranean; mainly winter (Dec.–Feb.) in Atlantic. External fertilization."
+      },
+      "fisheries": {
+        "fr": "4 flottilles : chalutiers côtiers, palangriers côtiers, barques artisanales, chalutiers hauturiers. Stock surexploité — zoning, fermetures spatio-temporelles.",
+        "ar": "أربعة أساطيل: سفن ساحلية، سفن خيوط طويلة، قوارب تقليدية، سفن أعالي البحار. المخزون مفرط الاستغلال — التقسيم والإغلاقات.",
+        "en": "4 fleets: coastal trawlers, coastal longliners, artisanal boats, offshore trawlers. Overexploited stock — zoning, closures."
+      },
+      "didYouKnow": {
+        "fr": [
+          "Le merlu est grégaire : il vit en groupe.",
+          "Une femelle peut pondre jusqu'à 1 million d'œufs.",
+          "Œufs et larves font partie de l'ichtyoplancton.",
+          "Au Maroc, deux espèces de merlus noirs cohabitent en Atlantique sud."
+        ],
+        "ar": [
+          "النازلي اجتماعي: يعيش في جماعات.",
+          "يمكن للأنثى وضع حتى مليون بيضة.",
+          "البيض واليرقات جزء من العوالق السمكية.",
+          "في المغرب، نوعان من النازلي الأسود في الأطلسي الجنوبي."
+        ],
+        "en": [
+          "Hake is gregarious — lives in groups.",
+          "A female can lay up to 1 million eggs.",
+          "Eggs and larvae are ichthyoplankton.",
+          "In Morocco, two black hake species inhabit the South Atlantic."
+        ]
+      },
+      "quiz": [
+        { "question": { "fr": "Le merlu vit en groupe.", "ar": "النازلي يعيش في جماعات.", "en": "Hake lives in groups." }, "options": [{ "fr": "Faux", "ar": "خطأ", "en": "False" }, { "fr": "Vrai", "ar": "صحيح", "en": "True" }], "answer": 1 },
+        { "question": { "fr": "Où vit le merlu ?", "ar": "أين يعيش النازلي؟", "en": "Where does hake live?" }, "options": [{ "fr": "Près du fond", "ar": "قرب القاع", "en": "Near the bottom" }, { "fr": "En surface", "ar": "في السطح", "en": "At the surface" }], "answer": 0 },
+        { "question": { "fr": "Le merlu se nourrit :", "ar": "النازلي يتغذى:", "en": "Hake feeds on:" }, "options": [{ "fr": "D'algues", "ar": "الطحالب", "en": "Algae" }, { "fr": "De zooplancton et de poissons", "ar": "عوالق حيوانية وأسماك", "en": "Zooplankton and fish" }], "answer": 1 },
+        { "question": { "fr": "Une femelle de merlu pond :", "ar": "أنثى النازلي تضع:", "en": "A female hake lays:" }, "options": [{ "fr": "Jusqu'à 1 million d'œufs", "ar": "حتى مليون بيضة", "en": "Up to 1 million eggs" }, { "fr": "1 seul œuf", "ar": "بيضة واحدة", "en": "Only 1 egg" }], "answer": 0 },
+        { "question": { "fr": "Par combien de flottilles le merlu est-il exploité ?", "ar": "بكم أسطول يستغل النازلي؟", "en": "How many fleets exploit hake?" }, "options": [{ "fr": "3 flottilles", "ar": "3 أساطيل", "en": "3 fleets" }, { "fr": "5 flottilles", "ar": "5 أساطيل", "en": "5 fleets" }], "answer": 1 },
+        { "question": { "fr": "Le merlu est pêché avec la senne tournante.", "ar": "يصطاد النازلي بالسنار الدوار.", "en": "Hake is fished with the rotating seine." }, "options": [{ "fr": "Vrai", "ar": "صحيح", "en": "True" }, { "fr": "Faux", "ar": "خطأ", "en": "False" }], "answer": 1 }
+      ]
+    },
+    {
+      "id": "crevette",
+      "image": "assets/species/crevette.png",
+      "color": "#e85a4f",
+      "name": { "fr": "Crevette rose", "ar": "الجمبري الوردي", "en": "Deepwater Rose Shrimp" },
+      "scientific": "Parapenaeus longirostris (Lucas, 1847)",
+      "production2023": 9741,
+      "tagline": {
+        "fr": "Petit crustacé nocturne qui migre verticalement à la nuit tombée.",
+        "ar": "قشريات صغيرة ليلية تهاجر عمودياً عند حلول الظلام.",
+        "en": "Small nocturnal crustacean migrating vertically at nightfall."
+      },
+      "description": {
+        "fr": "Migrations verticales : repos complet le jour, alimentation, mue, accouplement et ponte la nuit. Durée de vie max : 3 ans.",
+        "ar": "هجرات عمودية: راحة تامة نهاراً، تغذية وإلقاح وتزاوج وإباضة ليلاً. أقصى عمر: 3 سنوات.",
+        "en": "Vertical migrations: full rest by day; feeding, moulting, mating, spawning at night. Max lifespan: 3 years."
+      },
+      "habitat": {
+        "fr": "Fonds vaseux ou vaso-sableux entre 20 et 700 m de profondeur.",
+        "ar": "قيعان طينية أو رملية طينية بين 20 و700 م.",
+        "en": "Muddy or muddy-sandy bottoms between 20 and 700 m deep."
+      },
+      "diet": {
+        "fr": "Œufs et larves benthiques.",
+        "ar": "بيوض ويرقات قاعية.",
+        "en": "Benthic eggs and larvae."
+      },
+      "distribution": {
+        "fr": "Atlantique et Méditerranée. Au Maroc : Atlantique (Larache–El Jadida, Essaouira–Sidi Ifni), Méditerranée (Al Hoceima, Jebha, M'diq, Nador).",
+        "ar": "الأطلسي والمتوسط. في المغرب: الأطلسي (العرائش-الجديدة، الصويرة-سيدي إفني)، المتوسط (الحسيمة، الجبهة، المضيق، الناظور).",
+        "en": "Atlantic and Mediterranean. In Morocco: Atlantic (Larache–El Jadida, Essaouira–Sidi Ifni), Mediterranean (Al Hoceima, Jebha, M'diq, Nador)."
+      },
+      "reproduction": {
+        "fr": "Reproduction sexuée toute l'année avec pic février–avril et novembre. Fécondation interne.",
+        "ar": "تكاثر جنسي طوال السنة مع ذروة فبراير-أبريل ونونبر. إخصاب داخلي.",
+        "en": "Sexual reproduction year-round, peaking in February–April and November. Internal fertilization."
+      },
+      "fisheries": {
+        "fr": "3 flottilles : chalutiers côtiers, chalutiers côtiers congélateurs, crevettiers congélateurs hauturiers (technique tango). Stock pleinement à surexploité.",
+        "ar": "ثلاثة أساطيل: سفن ساحلية، سفن ساحلية مجمدة، سفن جمبري أعالي البحار. مخزون مستغل بالكامل إلى مفرط.",
+        "en": "3 fleets: coastal trawlers, coastal freezer trawlers, offshore freezer shrimpers (tango). Stock fully to overexploited."
+      },
+      "didYouKnow": {
+        "fr": [
+          "La salinité conditionne la ponte (35,5–36,5 psu optimaux).",
+          "Une femelle peut pondre jusqu'à 147 700 œufs.",
+          "Durée de vie maximale : 3 ans.",
+          "Pour préserver l'espèce, ne pas consommer de crevettes < 23 mm."
+        ],
+        "ar": [
+          "الملوحة تحدد الإباضة (35.5-36.5 psu).",
+          "يمكن للأنثى وضع حتى 147,700 بيضة.",
+          "أقصى عمر: 3 سنوات.",
+          "تجنب الجمبري بحجم أقل من 23 ملم للحفاظ عليه."
+        ],
+        "en": [
+          "Salinity drives spawning (35.5–36.5 psu optimal).",
+          "A female can lay up to 147,700 eggs.",
+          "Max lifespan: 3 years.",
+          "To preserve, avoid shrimp < 23 mm."
+        ]
+      },
+      "quiz": [
+        { "question": { "fr": "La crevette rose vit au maximum :", "ar": "يعيش الجمبري الوردي كحد أقصى:", "en": "The rose shrimp lives at most:" }, "options": [{ "fr": "30 ans", "ar": "30 سنة", "en": "30 years" }, { "fr": "3 ans", "ar": "3 سنوات", "en": "3 years" }], "answer": 1 },
+        { "question": { "fr": "Où vit la crevette rose ?", "ar": "أين يعيش الجمبري الوردي؟", "en": "Where does the rose shrimp live?" }, "options": [{ "fr": "Sur les fonds vaseux et sableux", "ar": "على القيعان الطينية والرملية", "en": "On muddy and sandy bottoms" }, { "fr": "Sur les fonds rocheux", "ar": "على القيعان الصخرية", "en": "On rocky bottoms" }], "answer": 0 },
+        { "question": { "fr": "Quel paramètre influence la ponte ?", "ar": "ما العامل المؤثر في الإباضة؟", "en": "Which parameter drives spawning?" }, "options": [{ "fr": "Les courants", "ar": "التيارات", "en": "Currents" }, { "fr": "La salinité", "ar": "الملوحة", "en": "Salinity" }], "answer": 1 },
+        { "question": { "fr": "Chez la crevette rose, la fécondation est :", "ar": "إخصاب الجمبري الوردي:", "en": "Rose shrimp fertilization is:" }, "options": [{ "fr": "Interne", "ar": "داخلي", "en": "Internal" }, { "fr": "Externe", "ar": "خارجي", "en": "External" }], "answer": 0 },
+        { "question": { "fr": "Par combien de flottilles est-elle exploitée ?", "ar": "بكم أسطول يستغل؟", "en": "By how many fleets?" }, "options": [{ "fr": "5 flottilles", "ar": "5 أساطيل", "en": "5 fleets" }, { "fr": "3 flottilles", "ar": "3 أساطيل", "en": "3 fleets" }], "answer": 1 },
+        { "question": { "fr": "La crevette rose est une espèce :", "ar": "الجمبري الوردي نوع:", "en": "The rose shrimp is:" }, "options": [{ "fr": "Pélagique", "ar": "سطحي", "en": "Pelagic" }, { "fr": "Démersale", "ar": "قاعي", "en": "Demersal" }], "answer": 1 }
+      ]
+    },
+    {
+      "id": "thon",
+      "image": "assets/species/thon.png",
+      "color": "#1e5fa3",
+      "name": { "fr": "Thon rouge", "ar": "التن الأحمر", "en": "Atlantic Bluefin Tuna" },
+      "scientific": "Thunnus thynnus (Linnaeus, 1758)",
+      "production2023": 3664,
+      "tagline": {
+        "fr": "Géant migrateur — jusqu'à 4 mètres et 900 kg.",
+        "ar": "عملاق مهاجر — حتى 4 أمتار و900 كلغ.",
+        "en": "Migrating giant — up to 4 metres and 900 kg."
+      },
+      "description": {
+        "fr": "Le thon rouge de l'Atlantique est la plus grande espèce de thon. Migrateur, il rejoint la Méditerranée pour se reproduire (avril–juin) et l'Atlantique pour se nourrir (juillet–septembre).",
+        "ar": "التن الأحمر الأطلسي أكبر أنواع التن. مهاجر، يلتحق بالمتوسط للتكاثر (أبريل-يونيو) والأطلسي للتغذي (يوليوز-شتنبر).",
+        "en": "Atlantic bluefin tuna is the largest tuna species. A migrator: heads to the Mediterranean to breed (April–June), Atlantic to feed (July–September)."
+      },
+      "habitat": {
+        "fr": "Pélagique dans les eaux tempérées de l'Atlantique et mers adjacentes jusqu'à 1000 m.",
+        "ar": "سطحي في المياه المعتدلة بالأطلسي والبحار المجاورة حتى 1000 م.",
+        "en": "Pelagic in temperate Atlantic waters and adjacent seas up to 1000 m."
+      },
+      "diet": {
+        "fr": "Juvéniles : crustacés, poissons, céphalopodes. Adultes : hareng, anchois, maquereau.",
+        "ar": "الصغار: قشريات وأسماك ورخويات. البالغون: الرنجة، الأنشوجة، الإسقمري.",
+        "en": "Juveniles: crustaceans, fish, cephalopods. Adults: herring, anchovy, mackerel."
+      },
+      "distribution": {
+        "fr": "Au Maroc : entre Moulay Bousselham et Tanger (migration génétique) et au détroit de Gibraltar (migration trophique).",
+        "ar": "في المغرب: بين مولاي بوسلهام وطنجة (هجرة تناسلية) ومضيق جبل طارق (هجرة غذائية).",
+        "en": "In Morocco: between Moulay Bousselham and Tangier (genetic migration) and Strait of Gibraltar (trophic)."
+      },
+      "reproduction": {
+        "fr": "Reproduction sexuée en Méditerranée (avril–juin). Fécondation externe.",
+        "ar": "تكاثر جنسي في المتوسط (أبريل-يونيو). إخصاب خارجي.",
+        "en": "Sexual reproduction in Mediterranean (April–June). External fertilization."
+      },
+      "fisheries": {
+        "fr": "3 flottilles : madragues (Atlantique), barques artisanales (lignes à mains, Gibraltar), 2 senneurs thoniers (Méditerranée). Stock pleinement exploité — gestion ICCAT (TAC, poids minimal, périodes).",
+        "ar": "ثلاثة أساطيل: المدراجوا (الأطلسي)، قوارب تقليدية (الخيوط اليدوية، جبل طارق)، سفينتا سنار (المتوسط). مخزون مستغل بالكامل — تدبير ICCAT.",
+        "en": "3 fleets: traps (Atlantic), artisanal boats (hand lines, Gibraltar), 2 tuna seiners (Mediterranean). Fully exploited — ICCAT management."
+      },
+      "didYouKnow": {
+        "fr": [
+          "Plus grande espèce de thon — jusqu'à 4 m.",
+          "Peut peser jusqu'à 900 kg.",
+          "Ponte dans des eaux > 24 °C en Méditerranée.",
+          "La femelle se reproduit plusieurs fois dans sa vie.",
+          "Une femelle peut pondre jusqu'à 45 millions d'œufs."
+        ],
+        "ar": [
+          "أكبر أنواع التن — حتى 4 أمتار.",
+          "يمكن أن يزن حتى 900 كلغ.",
+          "الإباضة في مياه > 24 °م بالمتوسط.",
+          "تتكاثر الأنثى عدة مرات في حياتها.",
+          "يمكن للأنثى وضع حتى 45 مليون بيضة."
+        ],
+        "en": [
+          "Largest tuna species — up to 4 m.",
+          "Can weigh up to 900 kg.",
+          "Spawns in waters > 24 °C in Mediterranean.",
+          "A female reproduces several times in life.",
+          "A female can lay up to 45 million eggs."
+        ]
+      },
+      "quiz": [
+        { "question": { "fr": "Le thon rouge effectue des migrations.", "ar": "التن الأحمر يهاجر.", "en": "The bluefin tuna migrates." }, "options": [{ "fr": "Faux", "ar": "خطأ", "en": "False" }, { "fr": "Vrai", "ar": "صحيح", "en": "True" }], "answer": 1 },
+        { "question": { "fr": "Le thon rouge est une espèce :", "ar": "التن الأحمر نوع:", "en": "The bluefin tuna is:" }, "options": [{ "fr": "Pélagique", "ar": "سطحي", "en": "Pelagic" }, { "fr": "Benthique", "ar": "قاعي", "en": "Benthic" }], "answer": 0 },
+        { "question": { "fr": "Le thon rouge se reproduit dans des eaux :", "ar": "يتكاثر في مياه:", "en": "Bluefin tuna spawns in waters:" }, "options": [{ "fr": "Froides", "ar": "باردة", "en": "Cold" }, { "fr": "Chaudes", "ar": "دافئة", "en": "Warm" }], "answer": 1 },
+        { "question": { "fr": "Une femelle ne se reproduit qu'une seule fois.", "ar": "تتكاثر الأنثى مرة واحدة فقط.", "en": "A female reproduces only once." }, "options": [{ "fr": "Faux", "ar": "خطأ", "en": "False" }, { "fr": "Vrai", "ar": "صحيح", "en": "True" }], "answer": 0 },
+        { "question": { "fr": "Le thon rouge atlantique est la plus petite espèce de thon.", "ar": "التن الأحمر الأطلسي أصغر أنواع التن.", "en": "Atlantic bluefin is the smallest tuna species." }, "options": [{ "fr": "Vrai", "ar": "صحيح", "en": "True" }, { "fr": "Faux", "ar": "خطأ", "en": "False" }], "answer": 1 },
+        { "question": { "fr": "Le thon rouge est pêché toute l'année au Maroc.", "ar": "يصطاد التن الأحمر طوال السنة بالمغرب.", "en": "Bluefin tuna is caught year-round in Morocco." }, "options": [{ "fr": "Vrai", "ar": "صحيح", "en": "True" }, { "fr": "Faux", "ar": "خطأ", "en": "False" }], "answer": 1 }
+      ]
+    },
+    {
+      "id": "anchois",
+      "image": "assets/species/anchois.png",
+      "color": "#5b8db5",
+      "name": { "fr": "Anchois", "ar": "الأنشوجة", "en": "European Anchovy" },
+      "scientific": "Engraulis encrasicolus (Linnaeus, 1758)",
+      "production2023": 21560,
+      "tagline": {
+        "fr": "Petit pélagique argenté, deuxième espèce la plus pêchée du Maroc.",
+        "ar": "سطحي صغير فضي، ثاني أكثر الأنواع اصطياداً في المغرب.",
+        "en": "Small silvery pelagic, Morocco's second most-fished species."
+      },
+      "description": {
+        "fr": "Petit poisson pélagique grégaire qui forme d'immenses bancs argentés. Reconnaissable à sa grande bouche et son corps fuselé.",
+        "ar": "سمكة سطحية صغيرة تشكل أسراباً ضخمة فضية. يميزها فمها الكبير وجسمها المغزلي.",
+        "en": "Small gregarious pelagic fish forming huge silvery schools. Recognized by its large mouth and slender body."
+      },
+      "habitat": {
+        "fr": "Espèce pélagique côtière, vit entre la surface et 180 m de profondeur, souvent en bancs très denses.",
+        "ar": "نوع سطحي ساحلي، يعيش بين السطح و180 م من العمق، غالباً في أسراب كثيفة.",
+        "en": "Coastal pelagic species, lives between the surface and 180 m deep, often in very dense schools."
+      },
+      "diet": {
+        "fr": "Plancton (zooplancton et phytoplancton), petits crustacés et larves.",
+        "ar": "العوالق (حيوانية ونباتية)، قشريات صغيرة ويرقات.",
+        "en": "Plankton (zooplankton and phytoplankton), small crustaceans and larvae."
+      },
+      "distribution": {
+        "fr": "Atlantique Est de la Norvège à l'Afrique du Sud, Méditerranée, Mer Noire. Au Maroc : abondant en Méditerranée et sur la côte atlantique nord (Larache–Casablanca).",
+        "ar": "شرق الأطلسي من النرويج إلى جنوب إفريقيا، المتوسط، البحر الأسود. في المغرب: يكثر في المتوسط والساحل الأطلسي الشمالي (العرائش-الدار البيضاء).",
+        "en": "East Atlantic from Norway to South Africa, Mediterranean, Black Sea. In Morocco: abundant in the Mediterranean and northern Atlantic coast (Larache–Casablanca)."
+      },
+      "reproduction": {
+        "fr": "Reproduction sexuée à fécondation externe. Ponte d'avril à octobre avec un pic en été. Œufs pélagiques en forme de poire.",
+        "ar": "تكاثر جنسي بإخصاب خارجي. الإباضة من أبريل إلى أكتوبر مع ذروة في الصيف. البيض سطحي بشكل كمثري.",
+        "en": "Sexual reproduction with external fertilization. Spawning from April to October, peaking in summer. Pear-shaped pelagic eggs."
+      },
+      "fisheries": {
+        "fr": "Pêché par senneurs côtiers et chalutiers pélagiques. Stock méditerranéen marocain considéré comme pleinement exploité — gestion par taille minimale et fermetures saisonnières.",
+        "ar": "يصطاد بسفن السنار الساحلية والسفن السطحية. المخزون المتوسطي المغربي مستغل بالكامل — تدبير بالحجم الأدنى والإغلاقات الموسمية.",
+        "en": "Fished by coastal seiners and pelagic trawlers. Moroccan Mediterranean stock considered fully exploited — managed via minimum size and seasonal closures."
+      },
+      "didYouKnow": {
+        "fr": [
+          "L'anchois peut former des bancs de plusieurs centaines de millions d'individus.",
+          "Sa durée de vie est courte : 3 à 4 ans maximum.",
+          "Sa peau argentée reflète la lumière pour échapper aux prédateurs.",
+          "Une femelle pond entre 13 000 et 40 000 œufs en plusieurs fois par saison.",
+          "C'est l'ingrédient principal de la sauce Worcestershire et de la pissaladière."
+        ],
+        "ar": [
+          "يمكن للأنشوجة تكوين أسراب من مئات الملايين من الأفراد.",
+          "عمرها قصير: 3 إلى 4 سنوات كحد أقصى.",
+          "جلدها الفضي يعكس الضوء للهروب من المفترسين.",
+          "تضع الأنثى بين 13,000 و40,000 بيضة عدة مرات في الموسم.",
+          "هي المكون الرئيسي لصلصة ووستيرشاير."
+        ],
+        "en": [
+          "Anchovy can form schools of several hundreds of millions of individuals.",
+          "Its lifespan is short: 3 to 4 years maximum.",
+          "Its silvery skin reflects light to escape predators.",
+          "A female lays 13,000 to 40,000 eggs in several batches per season.",
+          "It's the main ingredient of Worcestershire sauce and pissaladière."
+        ]
+      },
+      "quiz": [
+        { "question": { "fr": "L'anchois est :", "ar": "الأنشوجة:", "en": "The anchovy is:" }, "options": [{ "fr": "Pélagique", "ar": "سطحي", "en": "Pelagic" }, { "fr": "Démersal", "ar": "قاعي", "en": "Demersal" }], "answer": 0 },
+        { "question": { "fr": "Quelle est sa durée de vie maximale ?", "ar": "ما أقصى عمر له؟", "en": "What is its maximum lifespan?" }, "options": [{ "fr": "3-4 ans", "ar": "3-4 سنوات", "en": "3-4 years" }, { "fr": "20 ans", "ar": "20 سنة", "en": "20 years" }], "answer": 0 },
+        { "question": { "fr": "L'anchois se nourrit principalement de :", "ar": "تتغذى الأنشوجة أساساً على:", "en": "Anchovy feeds mainly on:" }, "options": [{ "fr": "Plancton", "ar": "العوالق", "en": "Plankton" }, { "fr": "Gros poissons", "ar": "أسماك كبيرة", "en": "Big fish" }], "answer": 0 },
+        { "question": { "fr": "La fécondation des œufs est :", "ar": "إخصاب البيض:", "en": "Egg fertilization is:" }, "options": [{ "fr": "Interne", "ar": "داخلي", "en": "Internal" }, { "fr": "Externe", "ar": "خارجي", "en": "External" }], "answer": 1 },
+        { "question": { "fr": "L'anchois forme des bancs très denses.", "ar": "تشكل الأنشوجة أسراباً كثيفة.", "en": "Anchovy forms very dense schools." }, "options": [{ "fr": "Vrai", "ar": "صحيح", "en": "True" }, { "fr": "Faux", "ar": "خطأ", "en": "False" }], "answer": 0 },
+        { "question": { "fr": "Couleur de la peau de l'anchois :", "ar": "لون جلد الأنشوجة:", "en": "Anchovy skin colour:" }, "options": [{ "fr": "Rouge", "ar": "أحمر", "en": "Red" }, { "fr": "Argentée", "ar": "فضي", "en": "Silvery" }], "answer": 1 }
+      ]
+    },
+    {
+      "id": "maquereau",
+      "image": "assets/species/maquereau.png",
+      "color": "#1e6fa3",
+      "name": { "fr": "Maquereau commun", "ar": "الإسقمري", "en": "Atlantic Mackerel" },
+      "scientific": "Scomber scombrus (Linnaeus, 1758)",
+      "production2023": 56830,
+      "tagline": {
+        "fr": "Sprinter des mers reconnaissable à ses bandes sombres ondulées sur le dos.",
+        "ar": "عداء البحار يميزه أشرطته الداكنة المتموجة على الظهر.",
+        "en": "Sea sprinter known for its dark wavy stripes on the back."
+      },
+      "description": {
+        "fr": "Poisson pélagique de forme fuselée, le maquereau est un nageur rapide qui effectue de longues migrations. Reconnaissable à ses 30 à 35 bandes sombres caractéristiques.",
+        "ar": "سمكة سطحية مغزلية الشكل، الإسقمري سباح سريع يقوم بهجرات طويلة. يميزه 30 إلى 35 شريطاً داكناً.",
+        "en": "Streamlined pelagic fish, the mackerel is a fast swimmer making long migrations. Recognizable by its 30 to 35 characteristic dark stripes."
+      },
+      "habitat": {
+        "fr": "Espèce pélagique migratrice, vit entre la surface et 250 m. Forme de grands bancs sur les plateaux continentaux.",
+        "ar": "نوع سطحي مهاجر، يعيش بين السطح و250 م. يشكل أسراباً كبيرة على الجروف القارية.",
+        "en": "Migratory pelagic species, lives between the surface and 250 m. Forms large schools over continental shelves."
+      },
+      "diet": {
+        "fr": "Carnivore : zooplancton, petits poissons (sprat, sardine, anchois) et crustacés.",
+        "ar": "لاحم: عوالق حيوانية، أسماك صغيرة (سبرات، سردين، أنشوجة) وقشريات.",
+        "en": "Carnivorous: zooplankton, small fish (sprat, sardine, anchovy) and crustaceans."
+      },
+      "distribution": {
+        "fr": "Atlantique Nord-Est de l'Islande au Maroc, Méditerranée, Mer Noire. Au Maroc : présent toute l'année, surtout sur la côte atlantique entre Tanger et Agadir.",
+        "ar": "شمال شرق الأطلسي من آيسلندا إلى المغرب، المتوسط، البحر الأسود. في المغرب: حاضر طوال السنة، خاصة على الساحل الأطلسي بين طنجة وأكادير.",
+        "en": "Northeast Atlantic from Iceland to Morocco, Mediterranean, Black Sea. In Morocco: present year-round, especially on the Atlantic coast between Tangier and Agadir."
+      },
+      "reproduction": {
+        "fr": "Reproduction sexuée à fécondation externe. Ponte de mars à juillet en Atlantique, surtout entre 5 et 70 m de profondeur. Une femelle pond environ 350 000 œufs.",
+        "ar": "تكاثر جنسي بإخصاب خارجي. الإباضة من مارس إلى يوليوز في الأطلسي. تضع الأنثى حوالي 350,000 بيضة.",
+        "en": "Sexual reproduction with external fertilization. Spawning from March to July in the Atlantic. A female lays about 350,000 eggs."
+      },
+      "fisheries": {
+        "fr": "Pêché par chalutiers pélagiques RSW, senneurs côtiers et palangriers. Stock atlantique géré conjointement avec l'UE — quotas et taille minimale (20 cm).",
+        "ar": "يصطاد بسفن سطحية RSW وسفن سنار ساحلية وسفن خيوط طويلة. المخزون الأطلسي مدبر بالاشتراك مع الاتحاد الأوروبي.",
+        "en": "Fished by RSW pelagic trawlers, coastal seiners and longliners. Atlantic stock co-managed with the EU — quotas and minimum size (20 cm)."
+      },
+      "didYouKnow": {
+        "fr": [
+          "Le maquereau peut nager jusqu'à 70 km/h en pointe.",
+          "Il n'a pas de vessie natatoire, ce qui l'oblige à nager en permanence.",
+          "Sa chair est riche en oméga-3, vitamine D et B12.",
+          "Les bandes sombres lui permettent de se camoufler dans les bancs.",
+          "Il peut vivre jusqu'à 17 ans et mesurer 50 cm."
+        ],
+        "ar": [
+          "يمكن للإسقمري السباحة حتى 70 كلم/س.",
+          "ليس له مثانة هوائية، مما يجبره على السباحة المستمرة.",
+          "لحمه غني بأوميغا-3 وفيتاميني D وB12.",
+          "الأشرطة الداكنة تمكنه من التمويه في الأسراب.",
+          "يمكن أن يعيش حتى 17 سنة ويبلغ طوله 50 سم."
+        ],
+        "en": [
+          "Mackerel can swim up to 70 km/h at peak speed.",
+          "It has no swim bladder, forcing it to swim constantly.",
+          "Its flesh is rich in omega-3, vitamin D and B12.",
+          "The dark stripes help it camouflage in schools.",
+          "It can live up to 17 years and reach 50 cm."
+        ]
+      },
+      "quiz": [
+        { "question": { "fr": "Pourquoi le maquereau doit-il nager en permanence ?", "ar": "لماذا يجب على الإسقمري السباحة باستمرار؟", "en": "Why must mackerel swim constantly?" }, "options": [{ "fr": "Il a peur du noir", "ar": "يخاف من الظلام", "en": "It fears the dark" }, { "fr": "Il n'a pas de vessie natatoire", "ar": "ليس له مثانة هوائية", "en": "It has no swim bladder" }], "answer": 1 },
+        { "question": { "fr": "Vitesse maximale du maquereau :", "ar": "السرعة القصوى للإسقمري:", "en": "Maximum mackerel speed:" }, "options": [{ "fr": "5 km/h", "ar": "5 كلم/س", "en": "5 km/h" }, { "fr": "70 km/h", "ar": "70 كلم/س", "en": "70 km/h" }], "answer": 1 },
+        { "question": { "fr": "Le maquereau est :", "ar": "الإسقمري:", "en": "Mackerel is:" }, "options": [{ "fr": "Migrateur", "ar": "مهاجر", "en": "Migratory" }, { "fr": "Sédentaire", "ar": "مستقر", "en": "Sedentary" }], "answer": 0 },
+        { "question": { "fr": "Combien de bandes sombres a-t-il ?", "ar": "كم شريطاً داكناً له؟", "en": "How many dark stripes does it have?" }, "options": [{ "fr": "3 à 5", "ar": "3 إلى 5", "en": "3 to 5" }, { "fr": "30 à 35", "ar": "30 إلى 35", "en": "30 to 35" }], "answer": 1 },
+        { "question": { "fr": "Sa chair est riche en :", "ar": "لحمه غني بـ:", "en": "Its flesh is rich in:" }, "options": [{ "fr": "Sucre", "ar": "سكر", "en": "Sugar" }, { "fr": "Oméga-3", "ar": "أوميغا-3", "en": "Omega-3" }], "answer": 1 },
+        { "question": { "fr": "Taille maximale du maquereau :", "ar": "الحجم الأقصى للإسقمري:", "en": "Maximum mackerel size:" }, "options": [{ "fr": "50 cm", "ar": "50 سم", "en": "50 cm" }, { "fr": "5 m", "ar": "5 أمتار", "en": "5 m" }], "answer": 0 }
+      ]
+    },
+    {
+      "id": "daurade",
+      "image": "assets/species/daurade.png",
+      "color": "#d4a857",
+      "name": { "fr": "Daurade royale", "ar": "الدوراد الملكي", "en": "Gilt-head Bream" },
+      "scientific": "Sparus aurata (Linnaeus, 1758)",
+      "production2023": 8420,
+      "tagline": {
+        "fr": "Reconnue à son bandeau doré entre les yeux — un des poissons les plus prisés du Maroc.",
+        "ar": "تعرف بعصابتها الذهبية بين العينين — من أكثر الأسماك تقديراً في المغرب.",
+        "en": "Known for the golden band between its eyes — one of Morocco's most prized fish."
+      },
+      "description": {
+        "fr": "Poisson démersal au corps ovale et comprimé. Caractérisée par une bande dorée entre les yeux et une tache sombre près des opercules. Très recherchée en gastronomie.",
+        "ar": "سمكة قاعية ذات جسم بيضوي ومضغوط. تتميز بشريط ذهبي بين العينين وبقعة داكنة قرب الغطاء الخيشومي. مرغوبة جداً في المطبخ.",
+        "en": "Demersal fish with an oval, compressed body. Characterized by a golden band between the eyes and a dark spot near the gill cover. Highly valued in gastronomy."
+      },
+      "habitat": {
+        "fr": "Espèce démersale côtière, vit sur fonds sableux ou rocheux entre 0 et 150 m. Tolère les eaux saumâtres (lagunes, estuaires).",
+        "ar": "نوع قاعي ساحلي، يعيش في القيعان الرملية أو الصخرية بين 0 و150 م. يتحمل المياه الشروبة (البحيرات، المصبات).",
+        "en": "Coastal demersal species, lives on sandy or rocky bottoms between 0 and 150 m. Tolerates brackish waters (lagoons, estuaries)."
+      },
+      "diet": {
+        "fr": "Carnivore : mollusques, crustacés (notamment les moules), petits poissons. Mâchoires puissantes pour broyer les coquillages.",
+        "ar": "لاحم: رخويات وقشريات (خاصة بلح البحر)، أسماك صغيرة. فكوك قوية لسحق الأصداف.",
+        "en": "Carnivorous: molluscs, crustaceans (notably mussels), small fish. Powerful jaws for crushing shells."
+      },
+      "distribution": {
+        "fr": "Atlantique Est des Îles Britanniques au Sénégal, Méditerranée. Au Maroc : abondante en Méditerranée (Nador, Al Hoceima) et lagunes atlantiques (Oualidia).",
+        "ar": "شرق الأطلسي من الجزر البريطانية إلى السنغال، المتوسط. في المغرب: تكثر في المتوسط (الناظور، الحسيمة) والبحيرات الأطلسية (الوليدية).",
+        "en": "East Atlantic from the British Isles to Senegal, Mediterranean. In Morocco: abundant in the Mediterranean (Nador, Al Hoceima) and Atlantic lagoons (Oualidia)."
+      },
+      "reproduction": {
+        "fr": "Hermaphrodite protandrique : naît mâle (1ʳᵉ–2ᵉ année) puis devient femelle. Ponte d'octobre à décembre. Une femelle pond entre 20 000 et 80 000 œufs par jour pendant la saison.",
+        "ar": "خنثى بدائية الذكورة: يولد ذكراً ثم يصبح أنثى. الإباضة من أكتوبر إلى دجنبر. تضع الأنثى بين 20,000 و80,000 بيضة يومياً في الموسم.",
+        "en": "Protandrous hermaphrodite: born male, becomes female. Spawning from October to December. A female lays 20,000 to 80,000 eggs per day during the season."
+      },
+      "fisheries": {
+        "fr": "Pêchée par palangriers, filets maillants et barques artisanales. Également produite en aquaculture marocaine. Taille minimale de capture : 20 cm.",
+        "ar": "تصطاد بسفن الخيوط الطويلة والشباك والقوارب التقليدية. تنتج أيضاً في الاستزراع البحري المغربي. الحجم الأدنى للصيد: 20 سم.",
+        "en": "Fished by longliners, gillnets and artisanal boats. Also produced in Moroccan aquaculture. Minimum catch size: 20 cm."
+      },
+      "didYouKnow": {
+        "fr": [
+          "Son nom « aurata » vient du latin pour « doré », à cause de la bande sur le front.",
+          "Elle change de sexe au cours de sa vie : mâle puis femelle.",
+          "Elle peut vivre jusqu'à 11 ans et atteindre 70 cm.",
+          "Ses dents arrière (molariformes) écrasent les coquilles de moules et coques.",
+          "C'est une des premières espèces marines élevées en aquaculture méditerranéenne."
+        ],
+        "ar": [
+          "اسمها «aurata» من اللاتينية «الذهبي» بسبب الشريط على الجبهة.",
+          "تغير جنسها خلال حياتها: ذكر ثم أنثى.",
+          "يمكن أن تعيش حتى 11 سنة وتبلغ 70 سم.",
+          "أسنانها الخلفية تسحق أصداف بلح البحر والصدف.",
+          "من أوائل الأنواع البحرية المستزرعة في المتوسط."
+        ],
+        "en": [
+          "Its name 'aurata' comes from the Latin for 'golden', due to its forehead band.",
+          "It changes sex during its life: male then female.",
+          "It can live up to 11 years and reach 70 cm.",
+          "Its molar-like back teeth crush mussel and cockle shells.",
+          "One of the first marine species farmed in Mediterranean aquaculture."
+        ]
+      },
+      "quiz": [
+        { "question": { "fr": "Quelle est sa caractéristique distinctive ?", "ar": "ما السمة المميزة لها؟", "en": "What is its distinctive feature?" }, "options": [{ "fr": "Bande dorée entre les yeux", "ar": "شريط ذهبي بين العينين", "en": "Golden band between the eyes" }, { "fr": "Tache rouge sur le ventre", "ar": "بقعة حمراء على البطن", "en": "Red belly spot" }], "answer": 0 },
+        { "question": { "fr": "Comment évolue son sexe ?", "ar": "كيف يتطور جنسها؟", "en": "How does its sex evolve?" }, "options": [{ "fr": "Mâle puis femelle", "ar": "ذكر ثم أنثى", "en": "Male then female" }, { "fr": "Toujours mâle", "ar": "دائماً ذكر", "en": "Always male" }], "answer": 0 },
+        { "question": { "fr": "La daurade vit :", "ar": "يعيش الدوراد:", "en": "The bream lives:" }, "options": [{ "fr": "En pleine eau", "ar": "في الماء المفتوح", "en": "In open water" }, { "fr": "Près du fond", "ar": "قرب القاع", "en": "Near the bottom" }], "answer": 1 },
+        { "question": { "fr": "Que mange-t-elle principalement ?", "ar": "بماذا تتغذى أساساً؟", "en": "What does it mainly eat?" }, "options": [{ "fr": "Plancton", "ar": "العوالق", "en": "Plankton" }, { "fr": "Coquillages et crustacés", "ar": "أصداف وقشريات", "en": "Shellfish and crustaceans" }], "answer": 1 },
+        { "question": { "fr": "Tolère-t-elle les eaux saumâtres ?", "ar": "هل تتحمل المياه الشروبة؟", "en": "Does it tolerate brackish water?" }, "options": [{ "fr": "Oui", "ar": "نعم", "en": "Yes" }, { "fr": "Non", "ar": "لا", "en": "No" }], "answer": 0 },
+        { "question": { "fr": "Sa taille maximale est :", "ar": "حجمها الأقصى:", "en": "Its maximum size is:" }, "options": [{ "fr": "70 cm", "ar": "70 سم", "en": "70 cm" }, { "fr": "3 m", "ar": "3 أمتار", "en": "3 m" }], "answer": 0 }
+      ]
+    },
+    {
+      "id": "espadon",
+      "image": "assets/species/espadon.png",
+      "color": "#3a5070",
+      "name": { "fr": "Espadon", "ar": "أبو سيف", "en": "Swordfish" },
+      "scientific": "Xiphias gladius (Linnaeus, 1758)",
+      "production2023": 2980,
+      "tagline": {
+        "fr": "Le sabreur des océans — un rostre de plus d'un mètre et une vitesse foudroyante.",
+        "ar": "مبارز المحيطات — منقار يفوق المتر وسرعة خاطفة.",
+        "en": "The ocean swordsman — a rostrum over a metre long and lightning speed."
+      },
+      "description": {
+        "fr": "Grand prédateur pélagique reconnaissable à son long rostre aplati en forme d'épée et à sa première nageoire dorsale en forme de voile. Il peut atteindre 4,5 m et 650 kg.",
+        "ar": "مفترس سطحي كبير يميزه منقاره الطويل المسطح على شكل سيف وزعنفته الظهرية الأولى الشراعية. يمكن أن يبلغ 4.5 م و650 كلغ.",
+        "en": "Large pelagic predator recognized by its long flattened sword-like rostrum and sail-shaped first dorsal fin. Can reach 4.5 m and 650 kg."
+      },
+      "habitat": {
+        "fr": "Espèce pélagique épi- et mésopélagique, vit entre la surface et 800 m de profondeur. Effectue des migrations verticales journalières (jusqu'à 1900 m la nuit).",
+        "ar": "نوع سطحي ومتوسط العمق، يعيش بين السطح و800 م. يقوم بهجرات عمودية يومية (حتى 1900 م ليلاً).",
+        "en": "Epi- and mesopelagic species, lives between the surface and 800 m. Performs daily vertical migrations (up to 1900 m at night)."
+      },
+      "diet": {
+        "fr": "Prédateur opportuniste : petits poissons (sardine, anchois, maquereau), céphalopodes (calmars), crustacés. Utilise son rostre pour étourdir ses proies.",
+        "ar": "مفترس انتهازي: أسماك صغيرة (سردين، أنشوجة، إسقمري)، رخويات (حبار)، قشريات. يستعمل منقاره لصعق فرائسه.",
+        "en": "Opportunistic predator: small fish (sardine, anchovy, mackerel), cephalopods (squid), crustaceans. Uses its rostrum to stun prey."
+      },
+      "distribution": {
+        "fr": "Toutes les eaux tempérées et tropicales du monde. Au Maroc : Atlantique central et sud, Méditerranée — notamment au détroit de Gibraltar lors des migrations.",
+        "ar": "جميع المياه المعتدلة والاستوائية في العالم. في المغرب: الأطلسي الأوسط والجنوبي، المتوسط — خاصة في مضيق جبل طارق.",
+        "en": "All temperate and tropical waters worldwide. In Morocco: central and south Atlantic, Mediterranean — notably at the Strait of Gibraltar during migrations."
+      },
+      "reproduction": {
+        "fr": "Reproduction sexuée à fécondation externe. Ponte en eaux chaudes (>23 °C) toute l'année dans les tropiques, en été en Méditerranée. Une femelle pond jusqu'à 16 millions d'œufs.",
+        "ar": "تكاثر جنسي بإخصاب خارجي. الإباضة في المياه الدافئة (>23 °م) طوال السنة في المناطق الاستوائية، في الصيف بالمتوسط. تضع الأنثى حتى 16 مليون بيضة.",
+        "en": "Sexual reproduction with external fertilization. Spawning in warm waters (>23 °C) year-round in the tropics, in summer in the Mediterranean. A female lays up to 16 million eggs."
+      },
+      "fisheries": {
+        "fr": "Pêché à la palangre dérivante de surface et aux filets maillants. Stock atlantique nord considéré pleinement exploité, méditerranéen surexploité — gestion ICCAT (TAC, taille minimale 25 kg).",
+        "ar": "يصطاد بالخيط الطويل العائم والشباك. المخزون الأطلسي الشمالي مستغل بالكامل، المتوسطي مفرط — تدبير ICCAT.",
+        "en": "Fished by drifting surface longlines and gillnets. North Atlantic stock fully exploited, Mediterranean overexploited — ICCAT management (TAC, minimum size 25 kg)."
+      },
+      "didYouKnow": {
+        "fr": [
+          "L'espadon peut nager à plus de 100 km/h en pointe.",
+          "Son rostre peut atteindre un tiers de la longueur totale de son corps.",
+          "Il possède un organe spécial qui réchauffe ses yeux et son cerveau dans les eaux froides.",
+          "C'est un solitaire — il ne forme jamais de bancs.",
+          "Il peut plonger à plus de 1900 m la nuit pour chasser."
+        ],
+        "ar": [
+          "يمكن لأبو سيف السباحة بأكثر من 100 كلم/س.",
+          "منقاره يبلغ ثلث طول جسمه.",
+          "له عضو خاص يدفئ عينيه ودماغه في المياه الباردة.",
+          "كائن منعزل — لا يشكل أسراباً.",
+          "يمكنه الغوص لأكثر من 1900 م ليلاً للصيد."
+        ],
+        "en": [
+          "Swordfish can swim at over 100 km/h at peak speed.",
+          "Its rostrum can reach a third of its total body length.",
+          "It has a special organ that warms its eyes and brain in cold waters.",
+          "It's a solitary fish — it never forms schools.",
+          "It can dive over 1900 m at night to hunt."
+        ]
+      },
+      "quiz": [
+        { "question": { "fr": "À quoi sert le rostre de l'espadon ?", "ar": "ما فائدة منقار أبو سيف؟", "en": "What is the swordfish's rostrum for?" }, "options": [{ "fr": "Étourdir ses proies", "ar": "صعق فرائسه", "en": "Stunning its prey" }, { "fr": "Creuser le sable", "ar": "حفر الرمل", "en": "Digging in sand" }], "answer": 0 },
+        { "question": { "fr": "L'espadon vit :", "ar": "أبو سيف يعيش:", "en": "Swordfish lives:" }, "options": [{ "fr": "En banc", "ar": "في أسراب", "en": "In schools" }, { "fr": "En solitaire", "ar": "منعزلاً", "en": "Alone" }], "answer": 1 },
+        { "question": { "fr": "Sa vitesse maximale est :", "ar": "سرعته القصوى:", "en": "Its maximum speed is:" }, "options": [{ "fr": "10 km/h", "ar": "10 كلم/س", "en": "10 km/h" }, { "fr": "Plus de 100 km/h", "ar": "أكثر من 100 كلم/س", "en": "Over 100 km/h" }], "answer": 1 },
+        { "question": { "fr": "Profondeur maximale de plongée :", "ar": "أقصى عمق غوص:", "en": "Maximum dive depth:" }, "options": [{ "fr": "100 m", "ar": "100 م", "en": "100 m" }, { "fr": "Plus de 1900 m", "ar": "أكثر من 1900 م", "en": "Over 1900 m" }], "answer": 1 },
+        { "question": { "fr": "L'espadon est :", "ar": "أبو سيف:", "en": "Swordfish is:" }, "options": [{ "fr": "Herbivore", "ar": "عاشب", "en": "Herbivore" }, { "fr": "Prédateur", "ar": "مفترس", "en": "Predator" }], "answer": 1 },
+        { "question": { "fr": "Une femelle peut pondre jusqu'à :", "ar": "تضع الأنثى حتى:", "en": "A female can lay up to:" }, "options": [{ "fr": "100 œufs", "ar": "100 بيضة", "en": "100 eggs" }, { "fr": "16 millions d'œufs", "ar": "16 مليون بيضة", "en": "16 million eggs" }], "answer": 1 }
+      ]
+    },
+    {
+      "id": "calmar",
+      "image": "assets/species/calmar.png",
+      "color": "#a85f47",
+      "name": { "fr": "Calmar européen", "ar": "الحبار الأوروبي", "en": "European Squid" },
+      "scientific": "Loligo vulgaris (Lamarck, 1798)",
+      "production2023": 6510,
+      "tagline": {
+        "fr": "Céphalopode acrobate aux 10 bras et à la peau qui change de couleur en un clin d'œil.",
+        "ar": "رخويات بهلوانية بعشرة أذرع وجلد يغير لونه في طرفة عين.",
+        "en": "Acrobatic cephalopod with 10 arms and skin that changes colour in a blink."
+      },
+      "description": {
+        "fr": "Céphalopode au corps tubulaire (manteau) et aux deux nageoires triangulaires latérales. Possède 8 bras et 2 longs tentacules munis de ventouses pour saisir ses proies.",
+        "ar": "رخويات ذات جسم أنبوبي (الرداء) وزعنفتين مثلثتين جانبيتين. له 8 أذرع و2 مجسات طويلة ذات محاجم لإمساك الفرائس.",
+        "en": "Cephalopod with tubular body (mantle) and two lateral triangular fins. Has 8 arms and 2 long tentacles with suckers to seize prey."
+      },
+      "habitat": {
+        "fr": "Espèce néritique pélagique, vit entre 20 et 500 m de profondeur. Migre vers la côte au printemps pour se reproduire et vers le large en hiver.",
+        "ar": "نوع شاطئي سطحي، يعيش بين 20 و500 م. يهاجر نحو الساحل في الربيع للتكاثر وإلى المياه العميقة في الشتاء.",
+        "en": "Neritic pelagic species, lives between 20 and 500 m deep. Migrates to the coast in spring to spawn and offshore in winter."
+      },
+      "diet": {
+        "fr": "Carnivore actif : petits poissons, crustacés, autres céphalopodes (cannibalisme fréquent).",
+        "ar": "لاحم نشط: أسماك صغيرة وقشريات ورخويات أخرى (التهام الجنس شائع).",
+        "en": "Active carnivore: small fish, crustaceans, other cephalopods (cannibalism is frequent)."
+      },
+      "distribution": {
+        "fr": "Atlantique Nord-Est de la Norvège au Sénégal, Méditerranée. Au Maroc : abondant sur le plateau continental atlantique et en Méditerranée occidentale.",
+        "ar": "شمال شرق الأطلسي من النرويج إلى السنغال، المتوسط. في المغرب: يكثر على الجرف القاري الأطلسي وغرب المتوسط.",
+        "en": "Northeast Atlantic from Norway to Senegal, Mediterranean. In Morocco: abundant on the Atlantic continental shelf and western Mediterranean."
+      },
+      "reproduction": {
+        "fr": "Reproduction sexuée à fécondation interne. Le mâle dépose un spermatophore dans le manteau de la femelle. Ponte côtière au printemps. Les œufs sont déposés en grappes blanches sur le fond.",
+        "ar": "تكاثر جنسي بإخصاب داخلي. يضع الذكر حقيبة منوية في رداء الأنثى. الإباضة الساحلية في الربيع. توضع البيوض في عناقيد بيضاء على القاع.",
+        "en": "Sexual reproduction with internal fertilization. The male deposits a spermatophore in the female's mantle. Coastal spawning in spring. Eggs deposited in white clusters on the bottom."
+      },
+      "fisheries": {
+        "fr": "Pêché par chalutiers de fond, palangres et turluttes (engin spécifique aux céphalopodes). Stock géré avec le poulpe — zoning et taille minimale.",
+        "ar": "يصطاد بسفن صيد القاع وخيوط طويلة وأدوات خاصة بالرخويات. المخزون مدبر مع الأخطبوط — التقسيم والحجم الأدنى.",
+        "en": "Fished by bottom trawlers, longlines and jigs (cephalopod-specific gear). Stock managed alongside octopus — zoning and minimum size."
+      },
+      "didYouKnow": {
+        "fr": [
+          "Le calmar peut changer de couleur instantanément grâce aux chromatophores de sa peau.",
+          "Il se déplace à reculons par jet d'eau (propulsion par siphon).",
+          "Il a trois cœurs et un sang bleu (hémocyanine au cuivre).",
+          "Sa durée de vie est très courte : 1 à 2 ans seulement.",
+          "Comme le poulpe, la femelle meurt après la ponte."
+        ],
+        "ar": [
+          "يمكن للحبار تغيير لونه فوراً بفضل الخلايا الصبغية في جلده.",
+          "يتحرك للوراء بنفث الماء (الدفع بالسيفون).",
+          "له ثلاثة قلوب ودم أزرق (الهيموسيانين النحاسي).",
+          "عمره قصير جداً: 1 إلى 2 سنة فقط.",
+          "مثل الأخطبوط، تموت الأنثى بعد الإباضة."
+        ],
+        "en": [
+          "Squid can change colour instantly thanks to skin chromatophores.",
+          "It moves backward via water jet (siphon propulsion).",
+          "It has three hearts and blue blood (copper-based haemocyanin).",
+          "Its lifespan is very short: only 1 to 2 years.",
+          "Like the octopus, the female dies after spawning."
+        ]
+      },
+      "quiz": [
+        { "question": { "fr": "Combien de bras et tentacules a le calmar ?", "ar": "كم ذراعاً ومجساً للحبار؟", "en": "How many arms and tentacles does squid have?" }, "options": [{ "fr": "8 bras + 2 tentacules", "ar": "8 أذرع + 2 مجسات", "en": "8 arms + 2 tentacles" }, { "fr": "4 bras seulement", "ar": "4 أذرع فقط", "en": "Only 4 arms" }], "answer": 0 },
+        { "question": { "fr": "Combien de cœurs a-t-il ?", "ar": "كم قلباً له؟", "en": "How many hearts does it have?" }, "options": [{ "fr": "1", "ar": "1", "en": "1" }, { "fr": "3", "ar": "3", "en": "3" }], "answer": 1 },
+        { "question": { "fr": "Comment se déplace le calmar ?", "ar": "كيف يتحرك الحبار؟", "en": "How does squid move?" }, "options": [{ "fr": "Par jet d'eau", "ar": "بنفث الماء", "en": "By water jet" }, { "fr": "Avec des nageoires uniquement", "ar": "بالزعانف فقط", "en": "With fins only" }], "answer": 0 },
+        { "question": { "fr": "Couleur de son sang :", "ar": "لون دمه:", "en": "Colour of its blood:" }, "options": [{ "fr": "Rouge", "ar": "أحمر", "en": "Red" }, { "fr": "Bleu", "ar": "أزرق", "en": "Blue" }], "answer": 1 },
+        { "question": { "fr": "Sa fécondation est :", "ar": "إخصابه:", "en": "Its fertilization is:" }, "options": [{ "fr": "Interne", "ar": "داخلي", "en": "Internal" }, { "fr": "Externe", "ar": "خارجي", "en": "External" }], "answer": 0 },
+        { "question": { "fr": "Durée de vie du calmar :", "ar": "عمر الحبار:", "en": "Squid lifespan:" }, "options": [{ "fr": "1 à 2 ans", "ar": "1 إلى 2 سنة", "en": "1 to 2 years" }, { "fr": "20 ans", "ar": "20 سنة", "en": "20 years" }], "answer": 0 }
+      ]
+    }
+  ]
+}

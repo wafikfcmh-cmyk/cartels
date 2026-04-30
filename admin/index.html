@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f0f4f8" />
+  <title>Back-office — Musée de la Mer, Al Hoceima</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <div class="water-stage" aria-hidden="true">
+    <div class="water-sea-bed"></div>
+    <div class="water-column"></div>
+    <div class="water-god-rays"></div>
+    <div class="water-caustics"></div>
+    <div class="water-ripple ripple-a"></div>
+    <div class="water-ripple ripple-b"></div>
+    <div class="water-ripple ripple-c"></div>
+    <div class="water-fish fish-a"></div>
+    <div class="water-fish fish-b"></div>
+  </div>
+  <div class="login-gate" id="loginGate">
+    <div class="login-card">
+      <div class="login-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="62" height="62">
+          <defs>
+            <linearGradient id="adminSea" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#84dbff"></stop>
+              <stop offset="1" stop-color="#1b88c6"></stop>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="28" fill="url(#adminSea)" opacity="0.18"></circle>
+          <path d="M11 33c9-10 20-14 31-9 5 2 9 4 12 3l-5 4 5 4c-3-1-7 1-12 3-11 5-22 1-31-10Z" fill="url(#adminSea)"></path>
+          <circle cx="41" cy="31" r="1.6" fill="#fff"></circle>
+        </svg>
+      </div>
+      <p class="login-kicker">Musée de la Mer — Al Hoceima</p>
+      <h1>Back-office du cartel</h1>
+      <p class="login-copy">Éditez les fiches espèces, prévisualisez le kiosque et publiez le contenu sur l’instance locale Docker.</p>
+      <input type="password" id="loginPwd" placeholder="Mot de passe administrateur" />
+      <button class="primary-btn" id="loginBtn">Se connecter</button>
+      <p class="login-error" id="loginError"></p>
+      <p class="login-hint">Mot de passe par défaut : <code>cartel-admin</code></p>
+    </div>
+  </div>
+
+  <div class="admin-app" id="adminApp" hidden>
+    <header class="admin-topbar">
+      <div class="topbar-copy">
+        <p class="topbar-kicker">Interface curatoriale</p>
+        <h1>Cartel interactif — kiosque & back-office</h1>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="version-box">
+          <span class="version-label">Version</span>
+          <span class="version-value" id="versionValue">0.0.0</span>
+        </div>
+        <button class="secondary-btn" id="btnImport">Importer JSON</button>
+        <button class="secondary-btn" id="btnExport">Exporter</button>
+        <button class="secondary-btn" id="btnSaveDraft">Enregistrer brouillon</button>
+        <button class="primary-btn" id="btnPublish">Publier sur le kiosque</button>
+        <button type="button" class="logout-btn" id="btnLogout">Se déconnecter</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="sidebar">
+        <div class="sidebar-block">
+          <p class="sidebar-title">Contenu général</p>
+          <button class="nav-link active" data-edit="meta">Musée & introduction</button>
+          <button class="nav-link" data-edit="preview">Aperçu kiosque</button>
+        </div>
+
+        <div class="sidebar-block">
+          <div class="sidebar-head">
+            <p class="sidebar-title">Espèces</p>
+            <button class="mini-btn" id="btnAddSpecies">+ Ajouter</button>
+          </div>
+          <ul class="species-list" id="speciesList"></ul>
+        </div>
+      </aside>
+
+      <main class="editor" id="adminMain"></main>
+    </div>
+
+    <div class="toast" id="admToast"></div>
+
+    <input type="file" id="fileInput" accept="application/json" hidden />
+    <input type="file" id="imgInput" accept="image/*" hidden />
+  </div>
+
+  <script src="admin.js" defer></script>
+</body>
+</html>

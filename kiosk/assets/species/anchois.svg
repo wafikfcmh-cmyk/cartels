@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="anchoisBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a4f6b"/>
+      <stop offset="0.35" stop-color="#7493b3"/>
+      <stop offset="0.55" stop-color="#c8d8e6"/>
+      <stop offset="0.75" stop-color="#e8eef4"/>
+      <stop offset="1" stop-color="#a4b6c8"/>
+    </linearGradient>
+    <linearGradient id="anchoisShine" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="anchoisEye" cx="0.4" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.4" stop-color="#a8c0d4"/>
+      <stop offset="1" stop-color="#0d1a2a"/>
+    </radialGradient>
+    <filter id="anchoisShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- BODY -->
+  <g filter="url(#anchoisShadow)">
+    <path d="M50 110 Q120 50 320 90 L450 60 L432 105 L470 110 L432 118 L450 165 L320 130 Q120 165 50 110 Z"
+          fill="url(#anchoisBody)" stroke="#1c2a3d" stroke-width="1.2"/>
+    <!-- lateral line -->
+    <path d="M120 113 Q220 95 380 110" stroke="#0c1a2c" stroke-width="1.5" fill="none" opacity="0.55"/>
+    <!-- silver shine -->
+    <path d="M100 80 Q220 55 380 85 Q300 105 200 95 Q140 90 100 80 Z" fill="url(#anchoisShine)"/>
+    <!-- gill cover -->
+    <path d="M105 90 Q108 110 105 130" stroke="#0c1a2c" stroke-width="1.2" fill="none" opacity="0.6"/>
+    <!-- pectoral fin -->
+    <path d="M150 130 Q170 165 200 152 Q180 145 150 130 Z" fill="#5a7290" opacity="0.85"/>
+    <!-- dorsal fin -->
+    <path d="M225 92 L260 70 L290 92 Z" fill="#5a7290" opacity="0.85"/>
+    <!-- anal fin -->
+    <path d="M270 138 L300 155 L320 140 Z" fill="#5a7290" opacity="0.85"/>
+    <!-- mouth -->
+    <path d="M70 113 Q60 120 50 110" stroke="#0c1a2c" stroke-width="1.4" fill="none"/>
+    <!-- eye -->
+    <circle cx="92" cy="105" r="9" fill="url(#anchoisEye)" stroke="#0c1a2c" stroke-width="0.8"/>
+    <circle cx="89" cy="102" r="2.5" fill="#fff"/>
+  </g>
+</svg>

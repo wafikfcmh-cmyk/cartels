@@ -228,10 +228,12 @@
     renderSpecies();
     renderFacts();
     renderQuiz();
+    syncDockActive();
   }
 
   function renderHeroStats() {
     const wrap = $("#heroStats");
+    if (!wrap) return;
     wrap.innerHTML = "";
     (state.content.featuredNumbers || []).forEach((item, index) => {
       const article = document.createElement("article");
@@ -292,8 +294,7 @@
     hero.style.setProperty("border-color", `${species.color || "#6dd0e8"}55`);
     hero.style.setProperty("box-shadow", `0 28px 70px ${hexToRgba(species.color || "#6dd0e8", 0.2)}`);
 
-    $("#speciesHeroImg").src = species.image;
-    $("#speciesHeroImg").alt = localize(species.name);
+    setImageWithFade($("#speciesHeroImg"), species.image, localize(species.name));
     $("#speciesName").textContent = localize(species.name);
     $("#speciesScientific").textContent = species.scientific || "";
     $("#speciesOverview").textContent = localize(species.overview);
@@ -374,6 +375,10 @@
 
     $("#quizTitle").textContent = species ? localize(species.name) : t("quiz");
     $("#scoreTotal").textContent = `/ ${pool.length}`;
+    const progressFill = $("#quizProgressFill");
+    if (progressFill) {
+      progressFill.style.width = pool.length ? `${(Math.min(state.quizIdx, pool.length) / pool.length) * 100}%` : "0%";
+    }
 
     if (!pool.length) {
       $("#quizQuestion").textContent = t("notAvailable");
@@ -381,6 +386,7 @@
       $("#quizFeedback").textContent = "";
       $("#quizResult").hidden = true;
       $("#quizStep").textContent = "0 / 0";
+      if (progressFill) progressFill.style.width = "0%";
       return;
     }
 
@@ -391,6 +397,7 @@
       $("#quizResult").hidden = false;
       $("#scoreNum").textContent = String(state.quizScore);
       $("#quizStep").textContent = `${pool.length} / ${pool.length}`;
+      if (progressFill) progressFill.style.width = "100%";
       return;
     }
 
@@ -398,6 +405,9 @@
     $("#quizResult").hidden = true;
     $("#quizStep").textContent = `${state.quizIdx + 1} / ${pool.length}`;
     $("#quizQuestion").textContent = localize(currentQuestion.question);
+    if (progressFill) {
+      progressFill.style.width = `${((state.quizIdx + 0.35) / pool.length) * 100}%`;
+    }
 
     const options = $("#quizOptions");
     options.innerHTML = "";
@@ -405,7 +415,11 @@
       const button = document.createElement("button");
       button.type = "button";
       button.className = "quiz-option";
-      button.textContent = localize(option);
+      const badge = String.fromCharCode(65 + (index % 26));
+      button.innerHTML = `
+        <span class="quiz-option-badge" aria-hidden="true">${badge}</span>
+        <span class="quiz-option-text">${escapeHtml(localize(option))}</span>
+      `;
       button.addEventListener("click", () => answerQuiz(index, currentQuestion.answer));
       options.appendChild(button);
     });
@@ -545,6 +559,32 @@
     const green = parseInt(normalized.slice(2, 4), 16);
     const blue = parseInt(normalized.slice(4, 6), 16);
     return `rgba(${red}, ${green}, ${blue}, ${alpha})`;
+  }
+
+  function setImageWithFade(imgEl, src, alt) {
+    if (!imgEl) return;
+    imgEl.classList.add("media-fade");
+    imgEl.classList.remove("is-ready");
+
+    const onReady = () => {
+      imgEl.classList.add("is-ready");
+    };
+
+    imgEl.onload = onReady;
+    imgEl.onerror = onReady;
+    imgEl.src = src || "";
+    imgEl.alt = alt || "";
+    if (imgEl.complete && imgEl.naturalWidth) {
+      requestAnimationFrame(onReady);
+    }
+  }
+
+  function syncDockActive() {
+    $$("[data-go]").forEach((button) => {
+      const destination = button.dataset.go;
+      const isActive = destination === state.currentScreen;
+      button.classList.toggle("is-active", Boolean(isActive));
+    });
   }
 
   async function init() {

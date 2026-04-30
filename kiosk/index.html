@@ -23,6 +23,8 @@
     <div class="ambient-god-rays"></div>
     <div class="ambient-caustics"></div>
     <div class="ambient-grid"></div>
+    <div class="ambient-currents currents-a"></div>
+    <div class="ambient-currents currents-b"></div>
     <div class="ambient-ripple ripple-a"></div>
     <div class="ambient-ripple ripple-b"></div>
     <div class="ambient-ripple ripple-c"></div>
@@ -37,56 +39,31 @@
     <div class="ambient-fish fish-a"></div>
     <div class="ambient-fish fish-b"></div>
     <div class="ambient-fish fish-c"></div>
+    <div class="ambient-creature creature-ray"></div>
+    <div class="ambient-creature creature-turtle"></div>
+    <div class="ambient-bottle bottle-a"></div>
+    <div class="ambient-bottle bottle-b"></div>
     <div class="ambient-bubbles" id="ambientBubbles"></div>
   </div>
 
   <div class="shell shell--pro">
-    <header class="masthead masthead--pro">
-      <div class="brand-lockup">
-        <div class="brand-mark brand-mark--animated" aria-hidden="true">
-          <svg class="brand-mark-svg" viewBox="0 0 64 64" width="44" height="44">
-            <defs>
-              <linearGradient id="brandSea" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#7ee8e0"></stop>
-                <stop offset="0.5" stop-color="#3eb8d8"></stop>
-                <stop offset="1" stop-color="#1a6fa0"></stop>
-              </linearGradient>
-              <linearGradient id="brandWave" x1="0" y1="1" x2="0" y2="0">
-                <stop offset="0" stop-color="rgba(126,232,224,0.35)"></stop>
-                <stop offset="1" stop-color="rgba(62,184,216,0.08)"></stop>
-              </linearGradient>
-            </defs>
-            <circle cx="32" cy="32" r="29" fill="url(#brandSea)" opacity="0.22"></circle>
-            <path class="brand-wave brand-wave--1" d="M4 42c8-4 16-4 24 0s16 4 24 0" fill="none" stroke="url(#brandWave)" stroke-width="2.2" stroke-linecap="round"></path>
-            <path class="brand-wave brand-wave--2" d="M4 48c8-4 16-4 24 0s16 4 24 0" fill="none" stroke="url(#brandWave)" stroke-width="1.6" stroke-linecap="round" opacity="0.7"></path>
-            <path d="M10 30c9-11 20-15 31-10 5 3 10 5 13 4l-5 4 5 4c-3-1-8 1-13 4-11 5-22 1-31-10Z" fill="url(#brandSea)"></path>
-            <circle cx="40.5" cy="29" r="1.5" fill="#f0fffe"></circle>
-          </svg>
-        </div>
-        <div class="brand-copy">
-          <p class="eyebrow" data-i18n-museum>Musée de la Pêche Maritime</p>
-          <h1 class="brand-title" data-i18n-borne>Borne 1 — Espèces emblématiques documentées</h1>
-        </div>
+    <div class="top-float-bar" aria-label="Préférences">
+      <div class="lang-switch lang-switch--float" role="group" aria-label="Langue">
+        <button class="lang-btn" data-lang="fr" aria-label="Français">
+          <span class="flag-badge flag-fr" aria-hidden="true"></span>
+          <span class="lang-text">FR</span>
+        </button>
+        <button class="lang-btn" data-lang="ar" aria-label="العربية">
+          <span class="flag-badge flag-ma" aria-hidden="true"></span>
+          <span class="lang-text">AR</span>
+        </button>
+        <button class="lang-btn" data-lang="en" aria-label="English">
+          <span class="flag-badge flag-us" aria-hidden="true"></span>
+          <span class="lang-text">EN</span>
+        </button>
       </div>
-
-      <div class="toolbar">
-        <div class="lang-switch" role="group" aria-label="Langue">
-          <button class="lang-btn" data-lang="fr" aria-label="Français">
-            <span class="flag-badge flag-fr" aria-hidden="true"></span>
-            <span class="lang-text">FR</span>
-          </button>
-          <button class="lang-btn" data-lang="ar" aria-label="العربية">
-            <span class="flag-badge flag-ma" aria-hidden="true"></span>
-            <span class="lang-text">AR</span>
-          </button>
-          <button class="lang-btn" data-lang="en" aria-label="English">
-            <span class="flag-badge flag-us" aria-hidden="true"></span>
-            <span class="lang-text">EN</span>
-          </button>
-        </div>
-        <div class="version-chip" id="versionTag">v2.0.0</div>
-      </div>
-    </header>
+      <div class="version-chip version-chip--float" id="versionTag">v2.0.0</div>
+    </div>
 
     <div class="update-banner" id="updateToast" role="status" aria-live="polite">
       <span class="update-dot"></span>
@@ -95,24 +72,14 @@
 
     <main class="app-shell app-shell--pro" id="app">
       <section class="screen active" data-screen="home">
-        <div class="hero-panel hero-panel--pro">
-          <div class="hero-copy">
+        <div class="home-center">
+          <div class="home-title">
             <p class="hero-kicker" data-i18n-select>Choisir une espèce</p>
-            <h2 class="hero-title" data-i18n-borne>Borne 1 — Espèces emblématiques documentées</h2>
-            <p class="hero-intro" data-i18n-intro></p>
+            <h2 class="home-title-text" data-i18n-borne>Borne 1 — Espèces emblématiques documentées</h2>
+            <p class="home-subtitle" data-i18n-intro></p>
           </div>
-          <div class="hero-stats" id="heroStats"></div>
+          <div class="species-grid species-grid--centered" id="speciesGrid"></div>
         </div>
-
-        <div class="section-head section-head--pro">
-          <div class="section-head-accent" aria-hidden="true"></div>
-          <div class="section-head-copy">
-            <p class="section-kicker" data-i18n-factscollection>Repères documentaires</p>
-            <h3 class="section-title" data-i18n-select>Choisir une espèce</h3>
-          </div>
-        </div>
-
-        <div class="species-grid" id="speciesGrid"></div>
       </section>
 
       <section class="screen" data-screen="species">
@@ -172,7 +139,12 @@
           <p class="panel-subtitle" data-i18n-quizprompt>Testez vos connaissances sur cette sélection.</p>
         </div>
         <div class="quiz-shell quiz-shell--pro">
-          <div class="quiz-progress" id="quizStep">1 / 1</div>
+          <div class="quiz-meta">
+            <div class="quiz-progress" id="quizStep">1 / 1</div>
+            <div class="quiz-progressbar" aria-hidden="true">
+              <div class="quiz-progressbar-fill" id="quizProgressFill"></div>
+            </div>
+          </div>
           <h3 class="quiz-question" id="quizQuestion"></h3>
           <div class="quiz-options" id="quizOptions"></div>
           <div class="quiz-feedback" id="quizFeedback"></div>
